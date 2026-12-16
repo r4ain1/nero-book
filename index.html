@@ -2078,6 +2078,9 @@
       if (state.view !== "reader") state.lastListView = state.view;
       state.activeId = id;
       state.view = "reader";
+      try {
+        if (window.location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
+      } catch (e) {}
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -2088,6 +2091,9 @@
       if (view !== "reader") {
         state.activeId = null;
         state.lastListView = view;
+        try {
+          if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
+        } catch (e) {}
       }
       state.page = 1;
       render();
@@ -2263,18 +2269,18 @@
     function renderHome() {
       const timelineItems = [...NERO_ITEMS]
         .filter(x => x.isNew || !["01", "07", "13", "17", "19"].includes(x.num))
-        .sort((a, b) => (b.isNew - a.isNew) || b.date.localeCompare(a.date))
+        .sort((a, b) => (b.isNew - a.isNew) || b.date.localeCompare(a.date) || (Number(b.num) - Number(a.num)))
         .slice(0, 6);
 
       const featuredBooks = [
+        NERO_ITEMS.find(x => x.num === "21"),
         NERO_ITEMS.find(x => x.num === "20"),
         NERO_ITEMS.find(x => x.num === "03"),
         NERO_ITEMS.find(x => x.num === "05"),
         NERO_ITEMS.find(x => x.num === "11"),
         NERO_ITEMS.find(x => x.num === "16"),
         NERO_ITEMS.find(x => x.num === "18"),
-        NERO_ITEMS.find(x => x.num === "10"),
-        NERO_ITEMS.find(x => x.num === "12")
+        NERO_ITEMS.find(x => x.num === "10")
       ].filter(Boolean);
 
       return `
@@ -2282,7 +2288,7 @@
           <div class="hero-left">
             <div class="hero-eyebrow">✦ NERO BOOK · AI 工作小组知识文库离线版</div>
             <h1 class="hero-title">把 ${NERO_ITEMS.length} 篇 AI 实战文档，变成同事一眼看懂的手边书册</h1>
-            <p class="hero-desc">完整收录飞书「AI 工作小组知识文库」全部 ${NERO_ITEMS.length} 篇实战节点（含图解教程）：从 FlClash 上网、Codex 团队部署、WorkBuddy 斜杠调用，到 Humanizer 去 AI 味、图表测评、Magpie 网关与 AI-Native 组织跃迁。双击即开，支持 8~16 栏带鱼屏自适应。</p>
+            <p class="hero-desc">完整收录飞书「AI 工作小组知识文库」全部 ${NERO_ITEMS.length} 篇实战节点（含图解教程）：从 FlClash 上网、谷歌账号登录养号、Codex 团队部署、WorkBuddy 斜杠调用，到 Humanizer 去 AI 味、图表测评、Magpie 网关与 AI-Native 组织跃迁。支持 8~16 栏带鱼屏自适应。</p>
             <div class="hero-meta-pills">
               <span class="meta-pill">📚 共 <strong>${NERO_ITEMS.length}</strong> 篇实战指南</span>
               <span class="meta-pill">🗂️ <strong>5</strong> 大专题板块</span>
@@ -2290,7 +2296,8 @@
             </div>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <button class="cta-btn nero-btn nero-press" type="button" data-goto="cards">浏览速览卡片 →</button>
+            <button class="cta-btn nero-btn nero-press" type="button" data-open="01-gmail-account">🔥 最新：谷歌账号登录/安全/养号 →</button>
+            <button class="icon-btn nero-btn nero-press" type="button" data-goto="cards">浏览速览卡片</button>
             <button class="icon-btn nero-btn nero-press" type="button" data-goto="shelf">打开 3D 书架</button>
           </div>
         </section>
@@ -2485,7 +2492,7 @@
     }
 
     function renderTimeline() {
-      const sorted = [...NERO_ITEMS].sort((a, b) => b.date.localeCompare(a.date) || Number(a.num) - Number(b.num));
+      const sorted = [...NERO_ITEMS].sort((a, b) => b.date.localeCompare(a.date) || Number(b.num) - Number(a.num));
       return `
         <div class="section-head">
           <div class="section-title-wrap">
@@ -2969,7 +2976,20 @@
       if (pill) pill.textContent = getColCountLabel();
     });
 
+    function syncFromHash() {
+      const h = (window.location.hash || "").replace(/^#/, "").trim();
+      if (h && !h.startsWith("sec-")) {
+        const hit = NERO_ITEMS.find(x => x.id === h);
+        if (hit) {
+          state.activeId = hit.id;
+          state.view = "reader";
+        }
+      }
+    }
+    window.addEventListener("hashchange", () => { syncFromHash(); render(); });
+
     saveBookmarks();
+    syncFromHash();
     render();
   </script>
 </body>
