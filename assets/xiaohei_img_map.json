@@ -1,0 +1,67 @@
+{
+  "01-flclash": {
+    "file": "assets/xiaohei/01-flclash.webp",
+    "alt": "小黑规则分流示意：微信直连、海外走Kitty节点、禁跑BT",
+    "sectionId": "s3"
+  },
+  "01-diagnosis-practice": {
+    "file": "assets/xiaohei/01-diagnosis-practice.webp",
+    "alt": "小黑本地沙箱直出Excel/4PL与保密红线隔离示意",
+    "sectionId": "deploy-compliance"
+  },
+  "01-markdown-slash": {
+    "file": "assets/xiaohei/01-markdown-slash.webp",
+    "alt": "小黑按压斜杠把杂乱排版压缩成纯净Markdown",
+    "sectionId": "one-click-deploy"
+  },
+  "02-research-skill": {
+    "file": "assets/xiaohei/02-research-skill.webp",
+    "alt": "小黑用Skill橙线串联检索、实验、整理与写作四座孤岛",
+    "sectionId": "pain-point"
+  },
+  "02-humanizer": {
+    "file": "assets/xiaohei/02-humanizer.webp",
+    "alt": "小黑刮除AI塑料味，保留真实数据回归说人话",
+    "sectionId": "six-modules"
+  },
+  "03-easy-cli-proxy": {
+    "file": "assets/xiaohei/03-easy-cli-proxy.webp",
+    "alt": "小黑拨动本机反代开关把多家订阅统一接到命令行Agent",
+    "sectionId": "positioning"
+  },
+  "03-one-api": {
+    "file": "assets/xiaohei/03-one-api.webp",
+    "alt": "小黑在NAS中转池调控多号池与全员额度审计仪表",
+    "sectionId": "core-features"
+  },
+  "00-nav-console": {
+    "file": "assets/xiaohei/00-nav-console.webp",
+    "alt": "小黑钉好四大分类索引卡片并开启每日10:00自动巡检",
+    "sectionId": "s2"
+  },
+  "04-orca-bots": {
+    "file": "assets/xiaohei/04-orca-bots.webp",
+    "alt": "小黑指挥Orca工作台4路并行不串台与手机遥控示意",
+    "sectionId": "s1"
+  },
+  "04-opc-second-brain": {
+    "file": "assets/xiaohei/04-opc-second-brain.webp",
+    "alt": "小黑把raw/只读资料编译进wiki/双链第二大脑并产出output/",
+    "sectionId": "s1"
+  },
+  "02-gemini-web-bot": {
+    "file": "assets/xiaohei/02-gemini-web-bot.webp",
+    "alt": "小黑用本地MCP线把WorkBuddy省积分直连Gemini网页端",
+    "sectionId": "s1"
+  },
+  "02-ppt-master-ref": {
+    "file": "assets/xiaohei/02-ppt-master-ref.webp",
+    "alt": "小黑按参考原稿先画HTML预览再输出双色克制可编辑PPTX",
+    "sectionId": "s1"
+  },
+  "03-agy-family": {
+    "file": "assets/xiaohei/03-agy-family.webp",
+    "alt": "小黑看守Google家庭组池分池统计并对超额账号0-Token熔断",
+    "sectionId": "s1"
+  }
+}
