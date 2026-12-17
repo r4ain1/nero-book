@@ -15,42 +15,42 @@
   <rect width="840" height="560" fill="#f5f6f7"/>
 
   <!-- 头部大标题 -->
-  <text x="40" y="45" class="main-title">WorkBuddy AI 助手：免翻墙辅助 Codex 部署与省钱模型矩阵</text>
+  <text x="40" y="45" class="main-title">WorkBuddy AI 助手：本地直连助手与 Codex 桌面端协同部署</text>
 
   <!-- 左列卡片：为什么先装 WorkBuddy？ -->
   <g transform="translate(40, 70)">
     <rect width="365" height="450" rx="10" fill="#ffffff" stroke="#dee0e3" stroke-width="1" filter="url(#card-shadow)"/>
     
     <rect x="20" y="20" width="325" height="36" rx="6" fill="#e1eaff"/>
-    <text x="35" y="43" class="col-title" fill="#3370ff">🛠️ 免翻墙辅助 IT 部署与排障</text>
+    <text x="35" y="43" class="col-title" fill="#3370ff">🛠️ 本地网络环境检查与命令行安装</text>
 
     <!-- 特点 1 -->
     <g transform="translate(20, 75)">
-      <text x="0" y="16" class="item-title">1. 国内网络直连，无需海外代理</text>
-      <text x="0" y="36" class="item-desc">在尚未配置好科学上网前，即可正常对话与驱动本地工具。</text>
+      <text x="0" y="16" class="item-title">1. 国内网络直连，开箱即用</text>
+      <text x="0" y="36" class="item-desc">在本地网络环境检查与命令行安装阶段，即可正常对话与驱动工具。</text>
     </g>
 
     <!-- 特点 2 -->
     <g transform="translate(20, 140)">
-      <text x="0" y="16" class="item-title">2. 全自动执行 FlClash 与 Codex 安装</text>
+      <text x="0" y="16" class="item-title">2. 全自动执行本地环境检查与 Codex 安装</text>
       <text x="0" y="36" class="item-desc">直接向 WorkBuddy 发送指令：</text>
       <rect x="0" y="44" width="325" height="34" rx="4" fill="#f2f3f5"/>
-      <text x="10" y="66" font-family="Consolas, monospace" font-size="11" fill="#3370ff">“帮我部署 FlClash 中适合我电脑的版本”</text>
-      <text x="0" y="94" class="item-desc">AI 将自动匹配架构、拉取安装包、解压并启动安装。</text>
+      <text x="10" y="66" font-family="Consolas, monospace" font-size="11" fill="#3370ff">“帮我检查本地网络环境并安装 Codex CLI”</text>
+      <text x="0" y="94" class="item-desc">AI 将自动匹配系统架构、检查依赖并完成命令行部署。</text>
     </g>
 
     <!-- 特点 3 -->
     <g transform="translate(20, 260)">
-      <text x="0" y="16" class="item-title">3. 自动探测代理节点与网络连通性</text>
-      <text x="0" y="36" class="item-desc">一键自检 7890 端口、Google Auth 及 OpenAI API，无需求助 IT。</text>
+      <text x="0" y="16" class="item-title">3. 自动探测本地端口与 API 连通性</text>
+      <text x="0" y="36" class="item-desc">一键自检 7890 本地端口、环境变量及官方 API 连通状态。</text>
     </g>
 
-    <!-- 底部邀请福利 -->
+    <!-- 底部官方链接 -->
     <g transform="translate(20, 340)">
       <rect width="325" height="85" rx="6" fill="#fdf6ec" stroke="#e6a23c" stroke-width="1"/>
-      <text x="12" y="24" class="badge" fill="#b88230">🎁 专属内测福利与链接：</text>
-      <text x="12" y="45" font-family="-apple-system, sans-serif" font-size="11" fill="#606266">通过邀请链接注册安装可直接获取 <tspan font-weight="bold" fill="#e6a23c">2000 算力积分</tspan>：</text>
-      <text x="12" y="66" font-family="Consolas, monospace" font-size="10.5" fill="#3370ff">https://www.workbuddy.cn/events/invite?...</text>
+      <text x="12" y="24" class="badge" fill="#b88230">🌐 官方文档与快速开始：</text>
+      <text x="12" y="45" font-family="-apple-system, sans-serif" font-size="11" fill="#606266">访问 WorkBuddy 官网获取桌面端安装包与使用指南：</text>
+      <text x="12" y="66" font-family="Consolas, monospace" font-size="10.5" fill="#3370ff">https://www.workbuddy.cn</text>
     </g>
   </g>
 

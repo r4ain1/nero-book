@@ -20,17 +20,17 @@
 
   <!-- 顶部标题 -->
   <text x="90" y="80" class="title">两步验证：选择其他验证方式 (Try another way)</text>
-  <text x="90" y="110" class="desc">为保障团队公共账号安全，Google 需核验身份。请在以下列表中选择指定的验证途径：</text>
+  <text x="90" y="110" class="desc">个人账号安全与官方 Team 席位双因素验证（2FA）规范，请选择验证途径：</text>
 
-  <!-- 选项 1: 默认手机推送 (不可用) -->
+  <!-- 选项 1: 默认手机推送 -->
   <g transform="translate(90, 140)">
     <rect width="620" height="74" rx="8" fill="#f8f9fa" stroke="#e0e0e0" stroke-width="1"/>
     <circle cx="35" cy="37" r="16" fill="#e8eaed"/>
     <text x="35" y="42" text-anchor="middle" font-size="16">📱</text>
     <text x="70" y="33" class="opt-title" fill="#70757a">在您的手机或平板电脑上点击“是”</text>
-    <text x="70" y="55" class="opt-desc">默认推送至管理员个人设备（请勿选择，非管理员无法接收通知）</text>
+    <text x="70" y="55" class="opt-desc">默认推送至已绑定主设备（若设备不在身边，请切换至验证器方式）</text>
     <rect x="520" y="24" width="75" height="26" rx="4" fill="#fce8e6"/>
-    <text x="557" y="41" text-anchor="middle" class="tag" fill="#c5221f">勿选 / 阻塞</text>
+    <text x="557" y="41" text-anchor="middle" class="tag" fill="#c5221f">备用选项</text>
   </g>
 
   <!-- 选项 2: Google 身份验证器 (推荐核心) -->
@@ -41,7 +41,7 @@
     <text x="70" y="36" class="opt-title" fill="#1a73e8">Google 身份验证器 (Google Authenticator) 动态口令</text>
     <text x="70" y="60" class="opt-desc" fill="#3c4043">获取 6 位数即时动态验证码（每 30 秒轮换，安全受控）</text>
     <rect x="500" y="28" width="95" height="28" rx="4" fill="#1a73e8"/>
-    <text x="547" y="46" text-anchor="middle" class="tag" fill="#ffffff">★ 务必选此项 ★</text>
+    <text x="547" y="46" text-anchor="middle" class="tag" fill="#ffffff">★ 推荐首选 ★</text>
   </g>
 
   <!-- 选项 3: 安全密钥 (不可用) -->
@@ -50,7 +50,7 @@
     <circle cx="35" cy="37" r="16" fill="#e8eaed"/>
     <text x="35" y="42" text-anchor="middle" font-size="16">🔑</text>
     <text x="70" y="33" class="opt-title" fill="#70757a">使用物理安全密钥 (Security Key)</text>
-    <text x="70" y="55" class="opt-desc">插入 USB 硬件硬件锁核验（团队未配置此硬件）</text>
+    <text x="70" y="55" class="opt-desc">插入 USB 硬件安全密钥进行核验（如未配置硬件锁请跳过）</text>
   </g>
 
   <!-- 选项 4: 短信验证码 (不可用) -->
@@ -59,14 +59,14 @@
     <circle cx="35" cy="37" r="16" fill="#e8eaed"/>
     <text x="35" y="42" text-anchor="middle" font-size="16">💬</text>
     <text x="70" y="33" class="opt-title" fill="#70757a">向安全手机号发送短信验证码</text>
-    <text x="70" y="55" class="opt-desc">发送至管理员境外备用手机卡（仅紧急恢复使用）</text>
+    <text x="70" y="55" class="opt-desc">向已绑定的个人安全手机号发送一次性验证码（仅紧急恢复使用）</text>
   </g>
 
   <!-- 底部操作提示 -->
   <g transform="translate(90, 520)">
     <rect width="620" height="90" rx="8" fill="#fef7e0" stroke="#f9ab00" stroke-width="1"/>
-    <text x="25" y="35" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="bold" fill="#b06000">💡 登录协同关键口令与步骤：</text>
+    <text x="25" y="35" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="bold" fill="#b06000">💡 个人 2FA 与官方 Team SSO 安全规范：</text>
     <text x="25" y="60" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#5f6368">1. 点击进入【Google 身份验证器】页面；</text>
-    <text x="25" y="80" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#5f6368">2. 立即在飞书/微信联系管理员 <tspan font-weight="bold" fill="#202124">阮观</tspan>，管理员即时查验动态 App 并发送 6 位验证码。</text>
+    <text x="25" y="80" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#5f6368">2. 启用个人独立验证器 App（TOTP）获取 6 位动态口令，并妥善保管备份恢复码。</text>
   </g>
 </svg>
