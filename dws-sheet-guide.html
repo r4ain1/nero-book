@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nero Book · 一句话装好钉钉 dws：解锁 AI 办公超能力</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F3;
+      --bg-grid: rgba(120, 113, 108, 0.068);
+      --bg-card: #FFFEFA;
+      --bg-card-sub: #F6F3EB;
+      --bg-hover: #F4EFE4;
+      --bg-nav: rgba(250, 248, 243, 0.92);
+      --ink-1: #1C1917;
+      --ink-2: #44403C;
+      --ink-3: #78716C;
+      --border: #E6E0D3;
+      --border-strong: #D5CCB9;
+      --amber: #D97706;
+      --amber-soft: #FEF3C7;
+      --brick: #C2410C;
+      --brick-soft: #FEE2E2;
+      --sage: #3B6E5C;
+      --sage-soft: #E3F1EC;
+      --slate: #3E607B;
+      --slate-soft: #E5EFF7;
+      --charcoal: #292524;
+      --card-shadow: 0 1px 2px rgba(28, 25, 23, 0.04), 0 4px 0 -1px #F5F1E7, 0 5px 0 -1px rgba(228, 222, 207, 0.91);
+      --font-sans: "Plus Jakarta Sans", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif;
+      --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+      --base-size: 15.5px;
+    }
+
+    body.dark {
+      --bg-paper: #171412;
+      --bg-grid: rgba(245, 240, 230, 0.045);
+      --bg-card: #211D1A;
+      --bg-card-sub: #2A2521;
+      --bg-hover: #302A25;
+      --bg-nav: rgba(23, 20, 18, 0.92);
+      --ink-1: #F5F1EA;
+      --ink-2: #D6CFC4;
+      --ink-3: #9C9488;
+      --border: #36302B;
+      --border-strong: #4A423B;
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.16);
+      --brick: #FB923C;
+      --brick-soft: rgba(239, 68, 68, 0.16);
+      --sage: #6EE7B7;
+      --sage-soft: rgba(59, 110, 92, 0.24);
+      --slate: #93C5FD;
+      --slate-soft: rgba(62, 96, 123, 0.25);
+      --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 4px 0 -1px #1D1916;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background-color: var(--bg-paper);
+      background-image:
+        linear-gradient(to right, var(--bg-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--bg-grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: var(--ink-1);
+      font-family: var(--font-sans);
+      font-size: var(--base-size);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--bg-nav);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      width: 100%;
+      padding: 10px clamp(14px, 2.2vw, 36px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-inner::-webkit-scrollbar { display: none; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--ink-1);
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--amber), var(--brick));
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 15px;
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.28);
+    }
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      white-space: nowrap;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--ink-1);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-hover); border-color: var(--amber); }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--brick);
+      border-color: var(--brick);
+      color: #fff;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px clamp(14px, 2.5vw, 32px) 68px;
+    }
+
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: clamp(22px, 3.5vw, 38px);
+      box-shadow: var(--card-shadow);
+      margin-bottom: 24px;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--sage-soft);
+      color: var(--sage);
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3.4vw, 34px);
+      line-height: 1.28;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .hero-lead {
+      color: var(--ink-2);
+      margin: 0 0 22px;
+      font-size: 15.5px;
+    }
+
+    .magic-card {
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.08), rgba(194, 65, 12, 0.05));
+      border: 2px solid var(--amber);
+      border-radius: 14px;
+      padding: clamp(16px, 2.5vw, 24px);
+      margin-bottom: 16px;
+    }
+    .magic-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .magic-label {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--brick);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .magic-targets {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .target-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--ink-2);
+    }
+    .magic-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: #1C1917;
+      color: #F5F1EA;
+      border-radius: 11px;
+      padding: 14px 16px;
+      font-family: var(--font-mono);
+      font-size: clamp(13px, 1.5vw, 15px);
+      line-height: 1.5;
+    }
+    .magic-box code {
+      word-break: break-all;
+      flex: 1 1 320px;
+    }
+    .copy-hero-btn {
+      flex-shrink: 0;
+      padding: 9px 18px;
+      border-radius: 9px;
+      border: none;
+      background: var(--amber);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .copy-hero-btn:hover { background: var(--brick); }
+    .copy-hero-btn:active { transform: scale(0.97); }
+    .magic-tip {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
+    .sec-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(18px, 2.8vw, 28px);
+      box-shadow: var(--card-shadow);
+      margin-bottom: 22px;
+    }
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: clamp(19px, 2.2vw, 23px);
+      margin: 0 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sec-sub {
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--ink-3);
+    }
+
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+    }
+    .cap-card {
+      background: var(--bg-card-sub);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .cap-card:hover { border-color: var(--amber); transform: translateY(-1px); }
+    .cap-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .cap-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink-1);
+    }
+    .cap-cmd {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--slate-soft);
+      color: var(--slate);
+    }
+    .cap-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+    .cap-prompt {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: 9px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink-1);
+    }
+    .cap-prompt span { flex: 1; }
+    .mini-copy {
+      flex-shrink: 0;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card-sub);
+      color: var(--ink-1);
+      cursor: pointer;
+    }
+    .mini-copy:hover { border-color: var(--amber); color: var(--amber); }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .step-box {
+      background: var(--bg-card-sub);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .step-num {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      margin-bottom: 8px;
+    }
+    .step-box h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+    }
+    .step-box p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+
+    .illus-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .illus-card {
+      margin: 0;
+      background: var(--bg-card-sub);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+    .illus-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      cursor: zoom-in;
+      background: #fff;
+    }
+    .illus-card figcaption {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--ink-3);
+      font-weight: 600;
+    }
+
+    .redline-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .redline-item {
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: var(--brick-soft);
+      border: 1px solid rgba(194, 65, 12, 0.25);
+      font-size: 13px;
+      color: var(--ink-1);
+    }
+
+    details.advanced-drawer {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--card-shadow);
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+    details.advanced-drawer summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 22px;
+      font-weight: 800;
+      font-size: 15.5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+      background: var(--bg-card);
+    }
+    details.advanced-drawer summary::-webkit-details-marker { display: none; }
+    details.advanced-drawer summary::after {
+      content: "展开查看 ▾";
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-card-sub);
+      border: 1px solid var(--border-strong);
+      color: var(--ink-2);
+    }
+    details.advanced-drawer[open] summary::after {
+      content: "收起 ▴";
+      color: var(--amber);
+      border-color: var(--amber);
+    }
+    .drawer-body {
+      padding: 0 22px 24px;
+      border-top: 1px solid var(--border);
+    }
+    .drawer-body h3 {
+      margin: 20px 0 8px;
+      font-size: 15.5px;
+      color: var(--ink-1);
+    }
+    .code-wrap {
+      position: relative;
+      background: #1C1917;
+      color: #F5F1EA;
+      border-radius: 10px;
+      padding: 12px 70px 12px 14px;
+      margin: 8px 0 14px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+    .code-wrap .mini-copy {
+      position: absolute;
+      top: 9px;
+      right: 9px;
+      background: #292524;
+      color: #F5F1EA;
+      border-color: #44403C;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-3);
+      margin-bottom: 4px;
+    }
+    .field input {
+      width: 100%;
+      padding: 8px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card-sub);
+      color: var(--ink-1);
+      font-family: var(--font-mono);
+      font-size: 13px;
+    }
+
+    table.cmd-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin: 10px 0;
+    }
+    table.cmd-table th, table.cmd-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.cmd-table th {
+      background: var(--bg-card-sub);
+      font-weight: 700;
+    }
+    table.cmd-table code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-3);
+      padding-top: 8px;
+    }
+    .footer a { color: var(--slate); }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 12, 10, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 90vh;
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    @media (max-width: 640px) {
+      .magic-box { flex-direction: column; align-items: stretch; }
+      .copy-hero-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html#03-dingtalk-dws-sheet">
+        <span class="brand-mark">N</span>
+        <span>Nero Book</span>
+        <span class="brand-tag">钉钉 dws 极简版</span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn" href="./index.html#03-dingtalk-dws-sheet">← 返回主站阅读</a>
+        <a class="btn" href="https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli" target="_blank" rel="noopener">⭐ GitHub 仓库</a>
+        <button class="btn" id="fontBtn" type="button">A+</button>
+        <button class="btn" id="themeBtn" type="button">🌙 深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-pill">✨ 极简小白友好版 · 零命令行负担 · 2026-12</div>
+      <h1>一句话给 AI 装上钉钉 dws，从此动嘴就能读写表格与办公</h1>
+      <p class="hero-lead">
+        不需要先学终端命令！<code>dws</code>（DingTalk Workspace CLI）是钉钉官方开源的工作台工具。把下面这<strong>一句话</strong>复制发给你的 AI 助手，它就会自动完成 CLI 与全部官方 Skill 安装，立刻接通钉钉办公能力。
+      </p>
+
+      <div class="magic-card">
+        <div class="magic-head">
+          <div class="magic-label">🚀 核心就这一步：复制下面这句话发给你的 AI，就能一键装好</div>
+          <div class="magic-targets">
+            <span class="target-tag">WorkBuddy</span>
+            <span class="target-tag">Codex</span>
+            <span class="target-tag">Antigravity</span>
+            <span class="target-tag">Claude Code / Cursor</span>
+          </div>
+        </div>
+        <div class="magic-box">
+          <code id="heroOneLiner">帮我安装钉钉 DWS : https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli</code>
+          <button class="copy-hero-btn" type="button" data-copy-id="heroOneLiner">📋 一键复制这句话发给 AI</button>
+        </div>
+        <p class="magic-tip">
+          💡 <strong>怎么用：</strong>原封不动发给 WorkBuddy / Codex / Antigravity 后等它安装完成；首次使用对 AI 说一句「帮我登录钉钉」，按弹出的链接扫码授权即可（需企业管理员先在后台开通 <code>dws</code> 访问权限）。
+        </p>
+      </div>
+    </section>
+
+    <section class="sec-card" id="capabilities">
+      <h2 class="sec-title">🧰 装完之后，你的 AI 立刻拥有这 7 大钉钉超能力</h2>
+      <p class="sec-sub">不用记任何命令参数，下面每句大白话都能直接复制发给 AI 试跑（表格示例已做全脱敏通用化，替换为你自己的表格即可）。</p>
+
+      <div class="cap-grid">
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">📊 查/写钉钉在线表格与 AI 表格</span>
+              <span class="cap-cmd">sheet · aitable</span>
+            </div>
+            <p class="cap-desc">自动读取工作表结构、汇总表与个人分表范围，精准写入工作明细与进度，不误覆盖公式。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-sheet">帮我把 12 月的工作明细填进钉钉表格（https://alidocs.dingtalk.com/i/nodes/&lt;你的表格nodeId&gt;）里，先读表结构再写入我的个人分表。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-sheet">复制</button>
+          </div>
+        </article>
+
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">💬 发/搜群消息与汇总群讨论</span>
+              <span class="cap-cmd">chat</span>
+            </div>
+            <p class="cap-desc">检索指定群或单聊消息记录、总结今日讨论重点，或通过群机器人与当前账号发送结构化通知。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-chat">帮我搜一下项目群里今天关于交付节点的讨论，把结论和待办提炼成 3 条给我。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-chat">复制</button>
+          </div>
+        </article>
+
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">👥 查通讯录、部门与岗位架构</span>
+              <span class="cap-cmd">contact · aisearch</span>
+            </div>
+            <p class="cap-desc">按姓名、部门、职责标签找对应同事，核对部门直属成员与上下级汇报关系。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-contact">帮我查一下通讯录里负责法务合规和财务对接的同事分别是谁、在哪个部门。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-contact">复制</button>
+          </div>
+        </article>
+
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">📧 读写、搜索与分拣钉钉邮件</span>
+              <span class="cap-cmd">mail</span>
+            </div>
+            <p class="cap-desc">按发件人或关键词检索邮件、汇总今日未读明细、起草并预览回复正文（确认后再发送）。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-mail">帮我分拣一下今天所有未读工作邮件，把需要我回复的按紧急程度排好。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-mail">复制</button>
+          </div>
+        </article>
+
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">📅 看日程、约共同空档与建待办</span>
+              <span class="cap-cmd">calendar · todo</span>
+            </div>
+            <p class="cap-desc">汇总今明两天的会议安排、帮多位同事查询共同空闲时间段，并直接创建带截止时间的待办。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-cal">帮我查一下明天下午有哪些空档，并建一个周五前交工作复盘的钉钉待办。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-cal">复制</button>
+          </div>
+        </article>
+
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">📝 读文档、知识库、钉盘与 AI 听记</span>
+              <span class="cap-cmd">doc · wiki · minutes</span>
+            </div>
+            <p class="cap-desc">搜索钉钉文档与知识库目录、查阅钉盘文件，以及读取会议 AI 听记的全文摘要与行动项。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-doc">帮我找一下昨天项目评审会的 AI 听记纪要，把会议结论和行动项整理给我。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-doc">复制</button>
+          </div>
+        </article>
+
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-name">✅ 查 OA 审批、考勤与工作日志</span>
+              <span class="cap-cmd">oa · attendance · report</span>
+            </div>
+            <p class="cap-desc">查看待我审批的 OA 单据明细、核对个人考勤打卡与排班，以及汇总团队提交的工作日志。</p>
+          </div>
+          <div class="cap-prompt">
+            <span id="p-oa">帮我看看我现在有哪些待处理的 OA 审批单，列出申请人和核心事由。</span>
+            <button class="mini-copy" type="button" data-copy-id="p-oa">复制</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec-card">
+      <h2 class="sec-title">🧭 极简 3 步上手 & 图解关键边界</h2>
+      <p class="sec-sub">所有授权与调用都走钉钉开放平台零信任链路，企业后台全程可审计；填表时只需守住「先读后写、不碰公式」两条原则。</p>
+
+      <div class="steps-grid">
+        <div class="step-box">
+          <div class="step-num">STEP 01</div>
+          <h3>发一句话给 AI 装好</h3>
+          <p>把顶部黑色框里那句话发给 WorkBuddy、Codex 或 Antigravity，等待它自动下载二进制与官方 Skill。</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">STEP 02</div>
+          <h3>扫码登录一次</h3>
+          <p>对 AI 说「帮我登录钉钉」（或自己执行 <code>dws auth login</code>），选定组织并完成扫码授权。</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">STEP 03</div>
+          <h3>用大白话直接吩咐干活</h3>
+          <p>附上表格链接或问题直接交代任务，涉及写入或外发时先让 AI 预览确认，再真正提交。</p>
+        </div>
+      </div>
+
+      <div class="illus-grid">
+        <figure class="illus-card">
+          <img src="./assets/xiaohei/03-dingtalk-dws-01-bridge.webp" alt="AI 通过 dws CLI 与钉钉开放平台安全桥接" loading="lazy" />
+          <figcaption>图 1 · AI 通过 dws 安全接入钉钉工作台</figcaption>
+        </figure>
+        <figure class="illus-card">
+          <img src="./assets/xiaohei/03-dingtalk-dws-02-read-write.webp" alt="AI 自动填表必须先读后写，预览确认后再落盘" loading="lazy" />
+          <figcaption>图 2 · 填表黄金法则：先读结构，再写分表</figcaption>
+        </figure>
+        <figure class="illus-card">
+          <img src="./assets/xiaohei/03-dingtalk-dws-03-zones.webp" alt="严禁修改汇总主表与公式列，只在个人分表空白行写入" loading="lazy" />
+          <figcaption>图 3 · 分表分区隔离，不覆盖公式与主表</figcaption>
+        </figure>
+        <figure class="illus-card">
+          <img src="./assets/xiaohei/03-dingtalk-dws-04-security.webp" alt="密钥与 Token 本地加密存储，严禁发群聊或写入公网仓库" loading="lazy" />
+          <figcaption>图 4 · 安全红线：凭证与内部 ID 严禁外泄</figcaption>
+        </figure>
+      </div>
+
+      <div class="redline-bar">
+        <div class="redline-item">🔒 <strong>不改主表与公式：</strong>让 AI 先读表头，识别出 <code>=COUNTA(...)</code> 等公式列并自动跳过。</div>
+        <div class="redline-item">🛡️ <strong>写前先预览：</strong>对重要表格或发送群消息/邮件时，先让 AI 列出拟写入内容再确认执行。</div>
+        <div class="redline-item">🚫 <strong>不泄露凭证：</strong><code>~/.dws/</code> Token、应用密钥及内部真实表格 <code>nodeId</code> 禁止发群聊或传公网。</div>
+      </div>
+    </section>
+
+    <details class="advanced-drawer" id="advanced-cli">
+      <summary>🔧 想了解底层命令、终端手动安装与通用表格参数？展开查看</summary>
+      <div class="drawer-body">
+        <h3>1. 终端手动一句话安装（不走 AI 对话时备用）</h3>
+        <p style="font-size:13.5px;color:var(--ink-2);margin:0 0 6px;">来源：钉钉官方仓库 <code>DingTalk-Real-AI/dingtalk-workspace-cli</code>（含 macOS / Linux / Windows 官方脚本）：</p>
+        <div class="code-wrap">
+          <code id="cmd-mac"># macOS / Linux 官方一键安装
+curl -fsSL https://raw.githubusercontent.com/DingTalk-Real-AI/dingtalk-workspace-cli/main/scripts/install.sh | sh</code>
+          <button class="mini-copy" type="button" data-copy-id="cmd-mac">复制</button>
+        </div>
+        <div class="code-wrap">
+          <code id="cmd-gitee"># macOS / Linux（国内 Gitee 加速镜像）
+curl -fsSL https://gitee.com/DingTalk-Real-AI/dingtalk-workspace-cli/raw/main/scripts/install.sh | DWS_GITEE_REPO=DingTalk-Real-AI/dingtalk-workspace-cli sh</code>
+          <button class="mini-copy" type="button" data-copy-id="cmd-gitee">复制</button>
+        </div>
+        <div class="code-wrap">
+          <code id="cmd-win"># Windows PowerShell 一键安装
+irm https://raw.githubusercontent.com/DingTalk-Real-AI/dingtalk-workspace-cli/main/scripts/install.ps1 | iex</code>
+          <button class="mini-copy" type="button" data-copy-id="cmd-win">复制</button>
+        </div>
+        <div class="code-wrap">
+          <code id="cmd-skills"># 登录授权 &amp; 单独补装全部 Agent Skills（npx skills）
+dws auth login
+npx skills add DingTalk-Real-AI/dingtalk-workspace-cli -g</code>
+          <button class="mini-copy" type="button" data-copy-id="cmd-skills">复制</button>
+        </div>
+
+        <h3>2. 通用在线表格自动填报生成器（全脱敏占位，仅在本地浏览器拼接）</h3>
+        <div class="form-grid">
+          <div class="field">
+            <label for="inName">你的分表名 / 姓名占位</label>
+            <input id="inName" type="text" value="&lt;你的姓名&gt;" />
+          </div>
+          <div class="field">
+            <label for="inNode">表格 nodeId（alidocs.dingtalk.com/i/nodes/ 后段）</label>
+            <input id="inNode" type="text" value="&lt;你的表格nodeId&gt;" />
+          </div>
+          <div class="field">
+            <label for="inSheet">个人分表 sheetId（可通过 sheet list 获取）</label>
+            <input id="inSheet" type="text" value="&lt;你的sheetId&gt;" />
+          </div>
+        </div>
+        <div class="code-wrap">
+          <code id="genPrompt"></code>
+          <button class="mini-copy" type="button" data-copy-id="genPrompt">复制</button>
+        </div>
+        <div class="code-wrap">
+          <code id="genCli"></code>
+          <button class="mini-copy" type="button" data-copy-id="genCli">复制</button>
+        </div>
+
+        <h3>3. 常用底层命令速查</h3>
+        <table class="cmd-table">
+          <thead>
+            <tr><th>操作场景</th><th>底层命令参考</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>查看当前登录账号</td><td><code>dws auth status</code> / <code>dws profile list</code></td></tr>
+            <tr><td>列出在线表格全部工作表与 sheetId</td><td><code>dws sheet sheet list --node "&lt;你的表格nodeId&gt;" --format json</code></td></tr>
+            <tr><td>读取指定区域单元格</td><td><code>dws sheet range get --node "&lt;你的表格nodeId&gt;" --sheet-id "&lt;你的sheetId&gt;" --range "A1:G40" --format json</code></td></tr>
+            <tr><td>更新单元格（支持二维 JSON 数组）</td><td><code>dws sheet range update --node "&lt;你的表格nodeId&gt;" --sheet-id "&lt;你的sheetId&gt;" --range "B4" --values '[[12]]' --yes</code></td></tr>
+            <tr><td>查看任意子命令契约（节省 Token）</td><td><code>dws schema "sheet range update" --compact</code></td></tr>
+          </tbody>
+        </table>
+
+        <h3>4. 参考来源与开源支持</h3>
+        <p style="font-size:13.5px;color:var(--ink-2);margin:6px 0 0;">
+          本页基于官方开源项目 <a href="https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli" target="_blank" rel="noopener">DingTalk-Real-AI/dingtalk-workspace-cli</a> 与钉钉开放平台公开文档整理，已做全量去实名与脱敏通用化处理。<br />
+          ⭐ 如果这份极简指南帮到了你，欢迎顺手去官方仓库点一颗 <strong>Star</strong> 支持开源团队！
+        </p>
+      </div>
+    </details>
+
+    <footer class="footer">
+      Nero Book · Oil Book 风格工坊 · <a href="./index.html#03-dingtalk-dws-sheet">返回主站目录</a>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox"><img id="lbImg" src="" alt="放大预览" /></div>
+
+  <script>
+    const copyText = async (txt, btn) => {
+      try {
+        await navigator.clipboard.writeText(txt);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      if (!btn) return;
+      const old = btn.textContent;
+      btn.textContent = "✓ 已复制";
+      setTimeout(() => { btn.textContent = old; }, 1600);
+    };
+
+    document.querySelectorAll("[data-copy-id]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.getAttribute("data-copy-id"));
+        if (target) copyText(target.textContent.trim(), btn);
+      });
+    });
+
+    const themeBtn = document.getElementById("themeBtn");
+    const fontBtn = document.getElementById("fontBtn");
+    let bigFont = false;
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.body.classList.toggle("dark");
+      themeBtn.textContent = isDark ? "☀ 浅色" : "🌙 深色";
+    });
+    fontBtn.addEventListener("click", () => {
+      bigFont = !bigFont;
+      document.documentElement.style.setProperty("--base-size", bigFont ? "17px" : "15.5px");
+      fontBtn.textContent = bigFont ? "A-" : "A+";
+    });
+
+    const inName = document.getElementById("inName");
+    const inNode = document.getElementById("inNode");
+    const inSheet = document.getElementById("inSheet");
+    const genPrompt = document.getElementById("genPrompt");
+    const genCli = document.getElementById("genCli");
+    const refreshGen = () => {
+      const n = (inName.value || "<你的姓名>").trim();
+      const node = (inNode.value || "<你的表格nodeId>").trim();
+      const sheet = (inSheet.value || "<你的sheetId>").trim();
+      genPrompt.textContent =
+`请使用 dws CLI 帮我填报钉钉在线表格（仅操作我的分表「${n}」，严禁修改汇总主表和公式单元格）：
+1. 表格链接：https://alidocs.dingtalk.com/i/nodes/${node}（nodeId: ${node}）
+2. 目标分表 sheetId：${sheet}
+3. 先用 dws sheet range get 读取结构，确认空行与公式列后，展示拟写入内容给我确认再写入。`;
+      genCli.textContent =
+`# 1. 查看分表清单获取 sheetId
+dws sheet sheet list --node "${node}" --format json
+
+# 2. 先读取前 40 行，确认表头与已有数据（不覆盖公式）
+dws sheet range get --node "${node}" --sheet-id "${sheet}" --range "A1:G40" --format json`;
+    };
+    [inName, inNode, inSheet].forEach(el => el.addEventListener("input", refreshGen));
+    refreshGen();
+
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lbImg");
+    document.querySelectorAll(".illus-card img").forEach(img => {
+      img.addEventListener("click", () => {
+        lbImg.src = img.src;
+        lb.classList.add("open");
+      });
+    });
+    lb.addEventListener("click", () => lb.classList.remove("open"));
+  </script>
+</body>
+</html>
