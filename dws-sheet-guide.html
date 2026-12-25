@@ -317,6 +317,69 @@
       box-shadow: 0 4px 14px rgba(28, 25, 23, 0.12);
     }
 
+
+    .bili-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .bili-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .bili-btn {
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--ink-1);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .bili-btn:hover { border-color: var(--amber); color: var(--amber); }
+    .bili-btn.primary {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #fff;
+    }
+    .bili-btn.primary:hover { background: var(--brick); border-color: var(--brick); color: #fff; }
+    .bili-note {
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+    .bili-iframe-wrap {
+      display: none;
+      margin-top: 12px;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #1C1917;
+    }
+    .bili-iframe-wrap.open { display: block; }
+    .bili-iframe-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
     .sec-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -684,6 +747,14 @@
           <source src="./assets/video/dingtalk-dws-guide.mp4" type="video/mp4" />
           你的浏览器暂不支持 HTML5 视频播放，请点击上方按钮下载 MP4 观看。
         </video>
+        <div class="bili-bar">
+          <div class="bili-actions">
+            <button class="bili-btn primary" id="toggleBiliBtn" type="button">▶ 切换为 B 站播放器</button>
+            <a class="bili-btn" href="https://www.bilibili.com/video/BV1wiSTziEmm/" target="_blank" rel="noopener">📺 在 B 站观看 (BV1wiSTziEmm) ↗</a>
+          </div>
+          <span class="bili-note">默认 MP4 直连无广告即刻可播；B站审核通过后即可正常播放</span>
+        </div>
+        <div class="bili-iframe-wrap" id="biliIframeWrap"></div>
       </div>
 
     </section>
@@ -992,6 +1063,22 @@ dws sheet range get --node "${node}" --sheet-id "${sheet}" --range "A1:G40" --fo
       });
     });
     lb.addEventListener("click", () => lb.classList.remove("open"));
+
+    const toggleBiliBtn = document.getElementById("toggleBiliBtn");
+    const biliIframeWrap = document.getElementById("biliIframeWrap");
+    if (toggleBiliBtn && biliIframeWrap) {
+      toggleBiliBtn.addEventListener("click", () => {
+        const isOpen = biliIframeWrap.classList.toggle("open");
+        if (isOpen) {
+          biliIframeWrap.innerHTML = '<iframe src="https://player.bilibili.com/player.html?bvid=BV1wiSTziEmm&page=1&high_quality=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" loading="lazy"></iframe>';
+          toggleBiliBtn.textContent = "✕ 收起 B 站播放器";
+        } else {
+          biliIframeWrap.innerHTML = "";
+          toggleBiliBtn.textContent = "▶ 切换为 B 站播放器";
+        }
+      });
+    }
+
   </script>
 </body>
 </html>
