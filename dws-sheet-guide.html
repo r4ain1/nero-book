@@ -275,6 +275,48 @@
       color: var(--ink-2);
     }
 
+
+    .hero-video-card {
+      margin-top: 16px;
+      background: var(--bg-card-sub);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: clamp(14px, 2vw, 18px);
+    }
+    .hero-video-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .hero-video-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink-1);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .hero-video-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+    .hero-video-player {
+      width: 100%;
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+      background: #1C1917;
+      box-shadow: 0 4px 14px rgba(28, 25, 23, 0.12);
+    }
+
     .sec-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -629,6 +671,21 @@
           💡 <strong>怎么用：</strong>原封不动发给 WorkBuddy / Codex / Antigravity 后等它安装完成；首次使用对 AI 说一句「帮我登录钉钉」，按弹出的链接扫码授权即可（需企业管理员先在后台开通 <code>dws</code> 访问权限）。
         </p>
       </div>
+
+      <div class="hero-video-card" id="video-demo">
+        <div class="hero-video-head">
+          <div class="hero-video-title">
+            <span>🎬 85 秒配乐视频演示：一句话装好钉钉 dws</span>
+            <span class="hero-video-badge">1080p · 01:25 · 5.43 MB</span>
+          </div>
+          <a class="mini-copy" href="./assets/video/dingtalk-dws-guide.mp4" download="dingtalk-dws-guide.mp4" style="text-decoration:none;">⬇ 下载 MP4 视频</a>
+        </div>
+        <video class="hero-video-player" controls preload="metadata" playsinline poster="./assets/xiaohei/03-dingtalk-dws-01-bridge.webp" style="width:100%;border-radius:12px;">
+          <source src="./assets/video/dingtalk-dws-guide.mp4" type="video/mp4" />
+          你的浏览器暂不支持 HTML5 视频播放，请点击上方按钮下载 MP4 观看。
+        </video>
+      </div>
+
     </section>
 
     <section class="sec-card" id="capabilities">
