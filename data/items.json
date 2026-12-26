@@ -1019,7 +1019,7 @@
   "num": "20",
   "category": "00 文库总览与导航",
   "catKey": "overview",
-  "title": "Nero Book 全站 39 篇导览控制台",
+  "title": "Nero Book 全站 40 篇导览控制台",
   "badge": "总控台",
   "isNew": true,
   "date": "2026-12-26",
@@ -1043,15 +1043,15 @@
   "sections": [
    {
     "title": "一、Nero Book 全站定位与四阶阅读路线",
-    "body": "**定位**：Nero Book 全站 39 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**39 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
+    "body": "**定位**：Nero Book 全站 40 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
    },
    {
     "title": "二、四大核心板块与 /models 评测专页架构",
-    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 39 篇导览控制台 + 主流大模型能力与方案对比专页 |"
+    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 40 篇导览控制台 + 主流大模型能力与方案对比专页 |"
    },
    {
     "title": "三、全站 35 篇文档速查大盘",
-    "body": "下表汇总 Nero Book 全站全部 **39 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 39 篇导览控制台](#00-nav-console) | 本页：全站 39 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |"
+    "body": "下表汇总 Nero Book 全站全部 **40 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 40 篇导览控制台](#00-nav-console) | 本页：全站 40 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |"
    },
    {
     "title": "四、阅读建议与开源共建指南",
@@ -2180,6 +2180,71 @@
     "id": "s4",
     "title": "4. 避坑与定位",
     "body": "- **权限极高是核心风险**：屏幕+键鼠+文件+终端+锁屏密码，等于交出整台机器；先局域网、非重要机器试，强密码，受信免密只给自己设备。\n- **中继信任**：默认公共节点是作者基础设施，加密为自述未审计；敏感场景自建中继或纯内网模式。\n- **未签名**：Windows SmartScreen、iOS 侧载 7 天重签、安卓 APK 侧载，只认官方 Releases+哈希。\n- **防仿冒**：官方明说从没上过苹果 App Store，商店同名应用是骗局；群聊只认客户端内入口。\n- **新项目**：11 月下旬建仓、12 月底 v0.13.0，迭代极快，稳定性与安全审计都待观察。"
+   }
+  ]
+ },
+ {
+  "id": "05-freecode",
+  "num": "40",
+  "category": "05 开源项目待试册",
+  "catKey": "trylist",
+  "title": "Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）",
+  "badge": "待试",
+  "isNew": true,
+  "date": "2026-12-27",
+  "tryStatus": "待试",
+  "stars": 29,
+  "forks": 16,
+  "license": "MIT（插件）",
+  "starsDate": "2026-12-27",
+  "originAuthor": "@yedabinbinah（X）",
+  "originUrl": "https://x.com/yedabinbinah/status/2136843139940077916",
+  "who": "想白嫖 DeepSeek 编程额度、能接受广告与数据授权换免费、且只拿非敏感代码试的人；公司/客户代码勿入",
+  "quote": "官方 freecode.sh 是广告+数据授权换免费的 AI 编程 Agent（DeepSeek 4.1 Flash 等）；第三方开源插件 FreeCode2API 把其桌面端上游逆向成本地 OpenAI/Anthropic 双协议网关，可接 Claude Code/Codex/OpenCode 等。帖子宣称每天约 1 亿 Token，官方未公布该数字，未核实。",
+  "pain": "免费模型额度要么限速限量、要么绑自家客户端；想在自己顺手的 Claude Code/Codex/Cherry Studio 里用免费 DeepSeek，缺一条本地反代通道。",
+  "principle": "官方：freecode.sh（Freecode Inc）网页/桌面 Agent，无需 API key/信用卡，默认模型 DeepSeek 4.1 Flash、Muse Ember 1.1，Gemini Helium 限时促销；靠界面 Sponsor 广告卡+高效模型+数据授权（licensing）覆盖成本，登录后个人每日额度、首次请求起 24 小时窗重置，Gemini Helium 周窗。插件：第三方 FreeCode2API（Go、MIT、约 7MB 单文件）复刻桌面端设备登录（OAuth device flow+DPoP+机器指纹），本地监听 127.0.0.1:10088，提供 /v1/chat/completions 与 /v1/messages，流量转发 api.freecode.sh；支持号池轮询/失败换号/出口代理池。插件非官方，官方未背书。",
+  "how": [
+   "先只用官方网页端 guest 试 3 条 prompt（无需登录），看模型质量与广告形态，别一上来绑账号反代",
+   "决定试插件前先读源码与官方 Terms/Privacy，账号设置里先关 data licensing（opt out），只用小号+非敏感玩具项目",
+   "本地源码构建运行（make build），只绑 127.0.0.1、设管理口令与下游 key，先接一个工具测额度消耗与 /usage 百分比，反推真实日额度",
+   "切 DeepSeek 官方直连时用单独限额的 key，别把主力 key 填进第三方插件配置"
+  ],
+  "pitfall": [
+   "额度数字未核实（核心）：帖子称每天约 1 亿 Token DeepSeek-V4.1-Flash-1214、1024K 上下文/327K 输出/40 tok/s，官方只说个人每日额度（百分比显示、24 小时窗重置、长任务耗更多），未公布 Token 数；NodeLoc 帖甚至称 10 亿/天，两说互斥，均属自述",
+   "数据换免费（官方明示）：免费靠广告+数据授权——官方可把合格编程会话（消息、工具活动、所选项目文件与代码）去标识后授权给商业/研究伙伴训练模型，某些地区默认开启、可 opt out；广告伙伴会拿到经尽力脱敏的对话/任务上下文。公司/客户/未公开代码绝对勿入",
+   "反代插件非官方：FreeCode2API 是逆向桌面端协议（设备登录+DPoP+机器指纹伪装），2026-12-25 才建仓、29 stars；同类插件一周内冒出多个（号池/出口代理/指纹隔离），明显是薅额度生态，官方随时可封号/改协议/收紧额度，ToS 风险自担",
+   "账号与凭据：插件要登录 Freecode 账号、保存 refresh token（会轮换），还能导入桌面端明文凭据；状态文件即账号钥匙，勿共享、勿放公网，管理口令与下游 key 必设",
+   "可持续性：广告+数据授权模式下额度/模型可随时变（官方明说 features/models/limits may change，免费非无限保证）；别把生产工作流押在它上面"
+  ],
+  "deployCmd": [
+   "# 先官方网页 guest 试用；插件源码构建、只绑 127.0.0.1，先关 data licensing，只用小号+玩具项目"
+  ],
+  "coverColor": "emerald",
+  "iconKey": "sparkles",
+  "score": 0,
+  "sourceUrl": "https://github.com/2951461586/FreeCode2API",
+  "coverTitle": "Freecode",
+  "coverSub": "广告换免费 DeepSeek · 待试",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入册：它是什么",
+    "body": "**分类**：05 开源项目待试册 · 免费模型 / 本地反代\n**状态**：待试（2026-12-27 入册，尚未实测，未注册/未安装）\n**官方**：[freecode.sh](https://freecode.sh)（Freecode Inc），免费 AI 编程 Agent，网页+桌面，无需 API key/订阅/信用卡；默认模型 DeepSeek 4.1 Flash、Muse Ember 1.1，Gemini Helium 限时促销（官网 2026-12-27 核验）\n**插件**：[2951461586/FreeCode2API](https://github.com/2951461586/FreeCode2API)（MIT，2026-12-25 建仓，核验时 29 stars、16 forks，Go 双协议网关）——第三方逆向，非官方插件\n**来源**：@yedabinbinah 2026-12-26 X 帖，宣称每天免费约 1 亿 Token DeepSeek、装插件本地反代保留广告、支持 DSH/Cherry Studio/Claude Code/Codex/OpenCode、OpenAI+Anthropic 接口、额度每日刷新无周限、用完切官方直连\n\n**宣称 vs 核验**：广告是收入来源——属实（官方 Sponsor cards）；每日刷新——基本属实（登录后个人每日额度，首次请求起 24 小时窗重置；但 Gemini Helium 是 7 天窗，帖子「无周限」不全对）；1 亿 Token/天、1024K 上下文、327K 输出、40 tok/s——官方未公布，未核实（NodeLoc 同类帖称 10 亿/天，数字互斥）；插件开源免费 Mac/Windows——FreeCode2API 确为 MIT 开源，但它是逆向网关而非官方插件。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理：它是怎么工作的",
+    "body": "- **官方免费模式**：三条腿——界面 Sponsor 广告卡（标注、不写进代码）、便宜高效模型、数据授权（把合格编程会话去标识后授权伙伴做训练/评测，可 opt out，某些地区默认开）。广告相关性会处理经尽力脱敏的对话/任务上下文。\n- **额度**：guest 可试 1 个浏览器项目至多 3 条 prompt；登录后个人每日额度以百分比显示（/usage），长任务耗更多，24 小时窗重置；云项目另有每天 8 小时运行时间。官方未给 Token 数。\n- **插件反代**：FreeCode2API 复刻桌面端设备登录（OAuth device flow + DPoP ES256 自证 + 机器指纹头），本地 127.0.0.1:10088 暴露 OpenAI /v1/chat/completions 与 Anthropic /v1/messages，转发至 api.freecode.sh 推理端点；含号池轮询、失败换号、出口代理池、内嵌控制台、下游 key/管理口令。纯 Go 标准库、单文件约 7MB（README 宣称，未实测）。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试：试用清单",
+    "body": "1. 先官方网页 guest 3 条 prompt 验模型质量/广告形态，不登录。\n2. 若继续：小号注册，先在账号设置 opt out data licensing，只喂玩具项目；记录 /usage 百分比随任务的消耗，反推真实日额度，验证「1 亿/天」说法。\n3. 插件只源码构建、只绑回环、设管理口令+下游 key；先接一个工具（如 Cherry Studio）测工具调用/流式/长上下文。\n4. 切 DeepSeek 官方直连用单独限额 key；主力 key 不进第三方配置。"
+   },
+   {
+    "id": "s4",
+    "title": "4. 避坑与定位",
+    "body": "- **数据授权是真代价**：会话+所选项目文件可被授权训练，默认开关因地区而异；敏感/公司代码勿入，opt out 后再用。\n- **逆向反代的 ToS/封号风险**：号池轮询、出口代理、指纹伪装都是对抗风控的形态，官方改协议或封号则全断；定位为薅羊毛实验，不进生产链路。\n- **凭据保管**：refresh token 状态文件=账号钥匙，0600、勿共享勿上公网；导入桌面端明文凭据功能慎用。\n- **额度可持续性**：官方明说模型/额度可变、免费非无限保证；广告保留是其模式的一部分，绕过广告更易触发封禁。"
    }
   ]
  }
