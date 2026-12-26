@@ -1019,7 +1019,7 @@
   "num": "20",
   "category": "00 文库总览与导航",
   "catKey": "overview",
-  "title": "Nero Book 全站 40 篇导览控制台",
+  "title": "Nero Book 全站 41 篇导览控制台",
   "badge": "总控台",
   "isNew": true,
   "date": "2026-12-26",
@@ -1043,15 +1043,15 @@
   "sections": [
    {
     "title": "一、Nero Book 全站定位与四阶阅读路线",
-    "body": "**定位**：Nero Book 全站 40 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
+    "body": "**定位**：Nero Book 全站 41 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
    },
    {
     "title": "二、四大核心板块与 /models 评测专页架构",
-    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 40 篇导览控制台 + 主流大模型能力与方案对比专页 |"
+    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 41 篇导览控制台 + 主流大模型能力与方案对比专页 |"
    },
    {
     "title": "三、全站 35 篇文档速查大盘",
-    "body": "下表汇总 Nero Book 全站全部 **40 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 40 篇导览控制台](#00-nav-console) | 本页：全站 40 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |"
+    "body": "下表汇总 Nero Book 全站全部 **41 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 41 篇导览控制台](#00-nav-console) | 本页：全站 41 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |\n| `#41` | 05 开源待试 | [Orca 灵动岛 & 声效副驾：顶部胶囊盯 Bot 开工/等你/完工（待试）](#05-orca-island-copilot) | Bot/群组分诊/24h 降噪/秒批（待试） |"
    },
    {
     "title": "四、阅读建议与开源共建指南",
@@ -2245,6 +2245,72 @@
     "id": "s4",
     "title": "4. 避坑与定位",
     "body": "- **数据授权是真代价**：会话+所选项目文件可被授权训练，默认开关因地区而异；敏感/公司代码勿入，opt out 后再用。\n- **逆向反代的 ToS/封号风险**：号池轮询、出口代理、指纹伪装都是对抗风控的形态，官方改协议或封号则全断；定位为薅羊毛实验，不进生产链路。\n- **凭据保管**：refresh token 状态文件=账号钥匙，0600、勿共享勿上公网；导入桌面端明文凭据功能慎用。\n- **额度可持续性**：官方明说模型/额度可变、免费非无限保证；广告保留是其模式的一部分，绕过广告更易触发封禁。"
+   }
+  ]
+ },
+ {
+  "id": "05-orca-island-copilot",
+  "num": "41",
+  "category": "05 开源项目待试册",
+  "catKey": "trylist",
+  "title": "Orca 灵动岛 & 声效副驾：顶部胶囊盯 Bot 开工/等你/完工（待试）",
+  "badge": "待试",
+  "isNew": true,
+  "date": "2026-12-27",
+  "tryStatus": "待试",
+  "stars": 5,
+  "forks": 0,
+  "license": "MIT",
+  "starsDate": "2026-12-27",
+  "originAuthor": "@PMbackttfuture（AI产品黄叔，X）",
+  "originUrl": "https://x.com/PMbackttfuture/status/2136695128178012171",
+  "who": "在 Orca 里同时跑多个 Bot、常要切回 Orca 看谁开工/等审批/完工的人；原生灵动岛只支持 macOS，Windows/Linux 只有 Orca 右侧面板+底栏指示（README 宣称）",
+  "quote": "Orca 插件+macOS 原生伴侣：屏幕顶部灵动岛胶囊按 Bot/群组归类显示运行中、等你、近期完成，24h 降噪，点一下直达对应会话；附离线声效包与秒批快捷键。插件市场审核状态以帖子为准（2026-12-26 称等待审核），未核实。",
+  "pain": "Bot 一多，进度跟踪靠切回 Orca 逐个翻会话：谁在跑、谁卡在等你审批、谁刚完工，通知又容易被并发事件刷屏；错过 Needs you 就让 Bot 干等。",
+  "principle": "两件套：①Orca 插件（manifest v2，id island-copilot，v1.0.1，要求 Orca >=1.4.300，execution=trusted-worker）贡献右侧面板 island-deck、底栏状态项与命令，订阅 agent.status.changed / workspace.* 事件并挂 agent.tool.before/after 钩子（onError=pass），声明能力 workspace:read/write、agent:read、terminal:send、storage/settings:own；②macOS 原生伴侣 Orca灵动岛.app（Swift，需 Xcode Command Line Tools 在插件目录 ./build.sh 本地构建），顶栏 CG Y=0 锚定、岛外鼠标穿透、宣称零辅助功能（TCC）权限快捷键 ⌥⇧I/⌥⇧M，秒批 ⌥Y/⌥N 仅气泡弹出时动态注册。插件与原生岛经 127.0.0.1 环回桥接同步（0600 发现文件+随机 256-bit Bearer，README 宣称）。状态按 Bot 群组→单 Bot→工作区归类去重，Needs you 静置超 24h 或会话已翻篇自动收进抽屉，可销账（同步关 Orca 原卡）或仅本地隐藏。双主题宣纸白/深海夜跟随 Orca 外观；三套离线声效包（三国军师/魔兽苦工/禅意木鱼）构建时本地合成、零联网下载（README 宣称）。非 macOS 自动降级为右侧面板+底栏。以上为 README/manifest 核验，实际效果未实测。",
+  "how": [
+   "先确认插件市场状态：帖子称还在等待审核，README 写市场搜「灵动岛 & 声效副驾」安装——以 Orca 插件市场实际能否搜到为准，搜不到就等过审，别从不明渠道装",
+   "Windows 先只试降级形态：装插件后看右侧「灵动岛副驾」面板+底栏指示，验 Bot/群组归类、等你/完工状态与点击直达是否准（用户主力是 Windows，原生岛用不上）",
+   "有 Mac 再试原生岛：审 build.sh 后本地构建，验顶栏锚定/鼠标穿透/秒批快捷键；先关声效或用禅意木鱼包，音量与防吵冷却调保守",
+   "权限逐项核对：安装时看 Orca 授权弹窗与 manifest 声明是否一致（workspace 写、terminal:send 尤其留意），试用期别让它销账关重要会话"
+  ],
+  "pitfall": [
+   "极新项目（核心）：2026-12-26 建仓、当天 v1.0.0→v1.0.1，核验时仅 5 stars、0 forks、1 open issue，无 GitHub Release；成熟度/兼容性全靠作者自述，Orca 版本要求 >=1.4.300，先确认自己版本",
+   "插件市场未过审（帖子自述）：审核中意味着未经 Orca 官方把关；README 的市场安装路径在过审前可能搜不到，勿用第三方打包版",
+   "权限面不小：trusted-worker 执行，声明 workspace:read/write、agent:read、terminal:send，能读全部 Bot 状态、往终端发内容、销账时同步关闭 Orca 原卡；装前审 src/ 与 orca-plugin.json，秒批 ⌥Y 是真批准，误触即放行",
+   "平台落差：原生灵动岛+声效+快捷键是 macOS 专属且要本地构建（Xcode CLT）；Windows/Linux 只剩面板+底栏，价值打折——与 #38 BrimDeck（Win11 灵动岛看 Agent 状态）有重叠，Win 上先比 BrimDeck 再决定",
+   "主题素材 IP：魔兽苦工包用「Work, work.」等经典台词与三国军师人设，音频宣称构建时本地合成而非原声采样，但名称/台词仍涉暴雪等 IP，个人自用无妨，勿商用分发或对外演示",
+   "本地桥接宣称未审计：127.0.0.1+0600 发现文件+256-bit Bearer 为 README 自述，未抓包/审码验证；原生岛宣称插件未授权也能独立直连，试用时留意它读了什么"
+  ],
+  "deployCmd": [
+   "# 先查 Orca 插件市场能否搜到「灵动岛 & 声效副驾」（帖子称审核中）；Windows 只试面板降级形态，装前审 manifest 权限"
+  ],
+  "coverColor": "slate",
+  "iconKey": "activity",
+  "score": 0,
+  "sourceUrl": "https://github.com/Backtthefuture/orca-island-copilot",
+  "coverTitle": "Orca 灵动岛",
+  "coverSub": "Bot 状态胶囊 · 待试",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入册：它是什么",
+    "body": "**分类**：05 开源项目待试册 · Orca 插件 / macOS 桌面工具\n**状态**：待试（2026-12-27 入册，尚未实测，未安装）\n**仓库**：[Backtthefuture/orca-island-copilot](https://github.com/Backtthefuture/orca-island-copilot)（MIT，2026-12-26 建仓，核验时 5 stars、0 forks，Swift+TypeScript；无 GitHub Release，版本 v1.0.1 在 manifest/提交信息中）\n**来源**：@PMbackttfuture（AI产品黄叔）2026-12-26 X 帖，称灵感来自 Orca Bot 插件设计师 Bot、参考 Vibe Island 设计，插件市场等待审核，演示视频展示不同主题以胶囊标签呈现 Bot 开工/等你/完工\n**与 #32 的关系**：不重复。#32 是「Orca 视频工作流」文章（木渡川用 Orca 做 AI 短片），本条是盯 Bot 进度的灵动岛插件，只是同属 Orca 生态。\n\n**宣称 vs 核验**：仓库/README/manifest 存在且内容与帖子一致（灵动岛、Bot 状态、双主题、声效）；「插件市场等待审核」为帖子自述，未在 Orca 市场核实；演示效果未实测。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理：它是怎么工作的",
+    "body": "- **插件侧**：orca-plugin.json（manifest v2，id `island-copilot`，v1.0.1，Orca >=1.4.300，`trusted-worker`）贡献右侧面板、底栏状态项、3 个命令（唤起/静音/演练秒批）与设置（语音包/音量/冷却/勿扰/白噪音/屏幕跟随）；订阅 `agent.status.changed`、`workspace.changed/created/removed`，挂 `agent.tool.before/after` 钩子（出错放行）。\n- **声明能力**：`workspace:read`、`workspace:write`、`agent:read`、`terminal:send`、`storage:own`、`settings:own`。\n- **原生岛（macOS）**：Swift 应用，插件目录 `island/build.sh` 本地构建（需 Xcode CLT），构建时用纯 Python 标准库脚本离线合成 12 条声效 .m4a；顶栏 `CG Y=0` 锚定、折叠 30pt 胶囊、岛外鼠标穿透、无刘海屏避让右侧图标；宣称零 TCC 权限快捷键，秒批 ⌥Y/⌥N 动态注册。\n- **桥接**：原生岛与插件经 `127.0.0.1` 环回+`0600` 发现文件+随机 256-bit Bearer 同步（README 宣称，未审计）。\n- **分诊降噪**：按 Bot 群组→单 Bot→工作区归类去重；Needs you 静置 >24h 或会话已翻篇收进抽屉；销账双轨（同步关原卡/仅本地隐藏）；点击直达前置 Orca 并切会话。\n- **非 macOS**：降级为右侧面板+底栏指示（README 宣称零报错，未实测）。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试：试用清单",
+    "body": "1. 先在 Orca 插件市场搜「灵动岛 & 声效副驾」确认过审状态，并核对自己 Orca 版本 >=1.4.300。\n2. Windows：只验面板降级形态的归类/状态/直达准确性，与 #38 BrimDeck 对比谁更顺手。\n3. macOS：审 `island/build.sh` 后本地构建，验顶栏融合、鼠标穿透、⌥⇧I 与秒批气泡；声效先静音或禅意包。\n4. 全程留意授权弹窗与 manifest 是否一致；销账/秒批先在不重要会话上试。"
+   },
+   {
+    "id": "s4",
+    "title": "4. 避坑与定位",
+    "body": "- **新到不能再新**：建仓与发帖同日，5 stars，无 Release；等市场过审+几轮迭代再上主力机更稳。\n- **权限**：trusted-worker+workspace 写+terminal:send+真秒批，装前审码，误触 ⌥Y 即批准。\n- **平台**：原生岛 macOS 专属；Win 用户价值主要在面板分诊，与 BrimDeck 功能重叠。\n- **IP 素材**：魔兽苦工台词/三国人设个人自用，勿商用分发。\n- **宣称未审计**：环回桥接、零 TCC、离线合成均为 README 自述。"
    }
   ]
  }
