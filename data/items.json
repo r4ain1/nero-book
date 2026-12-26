@@ -1019,7 +1019,7 @@
     "num": "20",
     "category": "00 文库总览与导航",
     "catKey": "overview",
-    "title": "Nero Book 全站 35 篇导览控制台",
+    "title": "Nero Book 全站 36 篇导览控制台",
     "badge": "总控台",
     "isNew": true,
     "date": "2026-12-26",
@@ -1043,15 +1043,15 @@
     "sections": [
       {
         "title": "一、Nero Book 全站定位与四阶阅读路线",
-        "body": "**定位**：Nero Book 全站 35 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**35 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
+        "body": "**定位**：Nero Book 全站 36 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**36 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
       },
       {
         "title": "二、四大核心板块与 /models 评测专页架构",
-        "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 35 篇导览控制台 + 主流大模型能力与方案对比专页 |"
+        "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 36 篇导览控制台 + 主流大模型能力与方案对比专页 |"
       },
       {
         "title": "三、全站 35 篇文档速查大盘",
-        "body": "下表汇总 Nero Book 全站全部 **35 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 35 篇导览控制台](#00-nav-console) | 本页：全站 35 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |"
+        "body": "下表汇总 Nero Book 全站全部 **36 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 36 篇导览控制台](#00-nav-console) | 本页：全站 36 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |"
       },
       {
         "title": "四、阅读建议与开源共建指南",
@@ -1934,6 +1934,70 @@
         "id": "s4",
         "title": "4. 避坑与定位",
         "body": "- **仓库更新停在 2026-02**：距今约 10 个月无新提交，装环境时优先检查模型名称、API SDK 与依赖冲突。\n- **官方免责声明**：仅作演示用途，非 Google 正式支持产品。\n- **额度控制**：并行候选数 + Critic 轮数会显著放大 API 调用量，初次测试建议开小候选数。\n- **防幻觉核图**：科研图严禁虚构实验步骤或统计数字，生成结果务必人工复审。"
+      }
+    ]
+  },
+  {
+    "id": "05-oil-video",
+    "num": "36",
+    "category": "05 开源项目待试册",
+    "catKey": "trylist",
+    "title": "Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）",
+    "badge": "待试",
+    "isNew": true,
+    "date": "2026-12-26",
+    "tryStatus": "待试",
+    "stars": 71,
+    "forks": 11,
+    "license": "MIT",
+    "starsDate": "2026-12-25",
+    "originAuthor": "Oil Book 博客",
+    "originUrl": "https://book.oiloil.org/blog/oil-video-skill",
+    "who": "想用 Claude Code / Codex / Cursor 等智能体做产品演示、宣传片或知识解说视频，又怕弱模型做出遮挡、字小、音画不对齐的人；先入册收藏，有空再试",
+    "quote": "给 SKILL.md 兼容智能体用的动效视频 Skill：免费版含无边白板、macOS、iOS 三种风格，核心底座含自动看片查错、脚本画布、找图抠图、4K 导出与局部重渲。",
+    "pain": "弱模型做视频容易出现遮挡、字太小、动效生硬、音画不对齐；长提示词教模型不稳定，长片改一处整片重渲返工成本高。",
+    "principle": "把强模型的调试流程沉淀成确定性脚本：入口 SKILL.md 只剩 43 行，先让模型按自己的最佳办法做完，再用脚本检查 16 类画面/声音问题；风格与核心底座拆开，自定义风格放 ~/.oil-video/styles/，升级不覆盖。长片按约 2 秒分片缓存，只重渲改动段，分章渲染并检查接缝。正式渲染前先生成本地脚本画布（分镜、口播、素材），在画布上写意见后一键复制回给 AI。",
+    "how": [
+      "先审后装：仓库 2026-12-17 才创建，安装命令 npx skills add oil-oil/oil-video 会拉取第三方代码，装前先看 skills/oil-video 下的脚本",
+      "环境需 Node.js、Chrome/Chromium、FFmpeg、ffprobe；官方验证 macOS 与 Windows 11，Linux 未在真机验证——Windows 机正合适",
+      "第一题用无边白板做 15 秒 AI 解说（如「AI 生图如何从纯噪声开始」），只看三件事：查错脚本抓到了什么、改一处局部重渲耗时、手机上字是否可读",
+      "与 #31 Cinetic 同题各做一条 15 秒对比：Cinetic 看上限质感，Oil Video 看下限稳定性与返工成本"
+    ],
+    "pitfall": [
+      "新仓库：2026-12-17 创建，核验时 71 stars、11 forks、82 commits，成熟度待观察",
+      "Pro 版 ¥99 一次买断（更多风格、口播配画面/字幕、自动粗剪、跨项目素材库）；免费版核心能力完整，先别买，试完再说",
+      "素材署名：内置免 Key 素源（Wikimedia、NASA、Internet Archive、Freesound CC0）自动登记来源；个别示例照片为 CC BY，商用前看 Third-Party Licenses",
+      "检查脚本只提醒不拦截，审美与事实仍需人眼终审（作者原话）"
+    ],
+    "deployCmd": [
+      "npx skills add oil-oil/oil-video  # 装前先审脚本"
+    ],
+    "coverColor": "brick",
+    "iconKey": "play",
+    "score": 0,
+    "sourceUrl": "https://github.com/oil-oil/oil-video",
+    "coverTitle": "Oil Video",
+    "coverSub": "界面解说视频 · 待试",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "1. 为什么入册：它是什么",
+        "body": "**分类**：05 开源项目待试册 · 视频 / Skill  \n**状态**：待试（2026-12-26 入册，尚未实测）  \n**仓库**：[oil-oil/oil-video](https://github.com/oil-oil/oil-video)（MIT，2026-12-17 建仓，核验时 71 stars、11 forks、82 commits，2026-12-25 核验）  \n**来源**：Oil Book 博客 2026-12-25 发布 [设计思路](https://book.oiloil.org/blog/oil-video-skill) · 官网 https://video.oiloil.org\n\n给 Claude Code / Codex / Cursor 等 SKILL.md 兼容智能体用的动效视频 Skill：描述需求、选风格，生成带声音的产品演示、宣传片和知识解说。免费版含 3 种风格：无边白板、macOS、iOS；核心底座含自动看片查错、脚本画布、找图抠图、4K 导出与局部重渲。\n\n与 #31 Cinetic 的区别：Cinetic 偏「智能体导演的电影感发布片」；Oil Video 偏「白板/软件界面解说与产品演示」，且自带查错与局部重渲工程链。两者不重复。"
+      },
+      {
+        "id": "s2",
+        "title": "2. 原理：它是怎么工作的",
+        "body": "- **脚本查错代替长提示词**：入口 SKILL.md 只剩 43 行（约 1.7 KB），先让模型按自己的最佳办法做完，再用确定性脚本检查 16 类画面/声音问题，不限制强模型上限。\n- **风格与底座拆开**：底座负责查错、素材、渲染；风格是独立模块，自定义风格放 `~/.oil-video/styles/`，升级不覆盖。\n- **熟悉界面降错**：默认无边白板 + 熟悉的软件界面，利用人和模型对日常界面的共识降低画面出错率。\n- **脚本画布先行**：正式渲染前先生成本地脚本画布（分镜、口播、素材），在画布上写意见后一键复制回给 AI。\n- **局部重渲**：长片按约 2 秒分片缓存，只重渲改动段；分章渲染并检查接缝。"
+      },
+      {
+        "id": "s3",
+        "title": "3. 怎么试：试用清单",
+        "body": "1. 先审后装：`npx skills add oil-oil/oil-video` 会拉取第三方代码，装前先看 `skills/oil-video` 下的脚本。\n2. 环境：Node.js、Chrome/Chromium、FFmpeg、ffprobe；官方验证 macOS 与 Windows 11，Linux 未在真机验证。\n3. 第一题用无边白板做 15 秒 AI 解说，只看查错脚本抓到了什么、改一处局部重渲耗时、手机上字是否可读。\n4. 与 #31 Cinetic 同题各做 15 秒对比：Cinetic 看上限质感，Oil Video 看下限稳定性与返工成本。"
+      },
+      {
+        "id": "s4",
+        "title": "4. 避坑与定位",
+        "body": "- **新仓库成熟度**：2026-12-17 创建，核验时 71 stars，待观察。\n- **Pro 先别买**：¥99 一次买断（更多风格、口播配画面/字幕、自动粗剪、跨项目素材库）；免费版核心能力完整。\n- **素材署名**：内置免 Key 素源自动登记来源；个别示例照片为 CC BY，商用前看 Third-Party Licenses。\n- **人眼终审**：检查脚本只提醒不拦截，审美与事实仍需人眼终审（作者原话）。"
       }
     ]
   }
