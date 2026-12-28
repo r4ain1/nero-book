@@ -1019,7 +1019,7 @@
   "num": "20",
   "category": "00 文库总览与导航",
   "catKey": "overview",
-  "title": "Nero Book 全站 66 篇导览控制台",
+  "title": "Nero Book 全站 67 篇导览控制台",
   "badge": "总控台",
   "isNew": true,
   "date": "2026-12-26",
@@ -1043,15 +1043,15 @@
   "sections": [
    {
     "title": "一、Nero Book 全站定位与四阶阅读路线",
-    "body": "**定位**：Nero Book 全站 66 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
+    "body": "**定位**：Nero Book 全站 67 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
    },
    {
     "title": "二、四大核心板块与 /models 评测专页架构",
-    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 66 篇导览控制台 + 主流大模型能力与方案对比专页 |"
+    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 67 篇导览控制台 + 主流大模型能力与方案对比专页 |"
    },
    {
     "title": "三、全站 35 篇文档速查大盘",
-    "body": "下表汇总 Nero Book 全站全部 **66 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 66 篇导览控制台](#00-nav-console) | 本页：全站 66 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |\n| `#41` | 05 开源待试 | [Orca 灵动岛 & 声效副驾：顶部胶囊盯 Bot 开工/等你/完工（待试）](#05-orca-island-copilot) | Bot/群组分诊/24h 降噪/秒批（待试） |"
+    "body": "下表汇总 Nero Book 全站全部 **67 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 67 篇导览控制台](#00-nav-console) | 本页：全站 67 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |\n| `#41` | 05 开源待试 | [Orca 灵动岛 & 声效副驾：顶部胶囊盯 Bot 开工/等你/完工（待试）](#05-orca-island-copilot) | Bot/群组分诊/24h 降噪/秒批（待试） |"
    },
    {
     "title": "四、阅读建议与开源共建指南",
@@ -3770,6 +3770,68 @@
     "id": "s4",
     "title": "4. 风险与避坑",
     "body": "- 全局快捷键与剪贴板历史涉及隐私，索引范围先定\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "05-gemini-notebook-kb",
+  "num": "67",
+  "category": "05 开源项目待试册",
+  "catKey": "trylist",
+  "title": "工作流：Gemini + Notebook 全自动知识库（汇报/PPT/论文）（待试）",
+  "badge": "待试",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "originAuthor": "edisonZ @ai_edisonZ（X）",
+  "originUrl": "https://x.com/ai_edisonZ/status/2137368657462526389",
+  "who": "要做年终汇报、PPT、论文/行业报告，又不想每次从零翻资料的人；这是工作流不是单个项目，先入册待试",
+  "quote": "一份持续追加的 Google Doc 当中转层，原始事实自动同步进 Notebook，同一资料库生成汇报大纲、PPT、信息图、播客、思维导图，回答带出处角标。",
+  "pain": "汇报/PPT/论文每次都要重新翻周报、表格、PDF 拼材料；AI 直接写又容易编数字、洗二手文案，核对出处费时。",
+  "principle": "三层结构：①原始事实层——长期维护一份 Google Doc（如《2026 原始事实记录》），平时只往末尾追加日期/项目/产出/量化数据/遗留问题/原链接，只放原始事实不放 AI 扩写稿；②Notebook 层——Doc 挂进 Gemini Notebook（原 NotebookLM）自动同步，原始 PDF/报告作独立来源挂入，提问只勾选本次相关来源，回答带出处角标可跳回原文，Studio 生成 PPT（详细版/精简版）、信息图、双人播客、思维导图、报告/闪卡；③Gemini 主站层——需要发散复盘/规划时切回主站挂载笔记本。自动写入三选一：A Gemini Agent 定时读 Gmail/Calendar/Drive 只追加（提示词写死只读边界）；B Antigravity 扫本地 Git 提交与周记、脱敏后追加（或走官方 NotebookLM MCP，OAuth 7 天续签有坑）；C 手动追加+Docs 内置 Gemini 规整，低频时最快。注意已生成成品不会随 Doc 自动刷新，交付前重新生成。",
+  "how": [
+   "五分钟最小试用：新建笔记本，拖入 3 份旧周报或 3 篇未读完的 PDF，右栏生成一次信息图或 PPT，看质量与省时程度",
+   "核对防编造：抽查生成稿关键数字，点角标回原文，缺失处是否标待补充而非编造",
+   "试中转层：建一份原始事实 Doc 挂入笔记本，追加一条后确认同步与重新生成成品的流程",
+   "选一条自动写入路线（A/B/C 只选一），先手动跑通再谈自动化；公司资料先脱敏",
+   "试完回填结论：汇报/PPT/论文哪个场景真省时，值不值得长期维护事实库"
+  ],
+  "pitfall": [
+   "数据合规（核心）：未公开财报、客户隐私、核心代码不要放个人免费/Pro 版，脱敏或走企业合规通道；公司周报入个人笔记本前先想清",
+   "Agent 自动化必须写死安全边界：只读+向指定文档追加，禁止发邮件/改日程/改共享权限",
+   "产品毛病（作者自述）：网页刷新后中栏聊天记录清空，满意回答立即保存到笔记；中文小字偶有错别字/糊字；复杂表格数字可能看串行，交付前人工核对",
+   "防二手污染：只喂原始事实与原版文件，先让 AI 扩写的总结不要再喂回去",
+   "免费版额度与 Agent 入口按地区/账号而异，以官方权益页为准；作者效果评价为自述，未实测"
+  ],
+  "deployCmd": [
+   "# 入口 notebooklm.google.com；先五分钟最小试用：3 份旧周报/PDF 生成信息图或 PPT（公司资料先脱敏）"
+  ],
+  "coverColor": "sage",
+  "iconKey": "book",
+  "score": 0,
+  "sourceUrl": "https://x.com/ai_edisonZ/status/2137368657462526389",
+  "coverTitle": "Notebook 知识库",
+  "coverSub": "工作流 · 待试",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入册：这是什么工作流",
+    "body": "**分类**：05 开源项目待试册 · 工作流（非单个项目）  \n**状态**：待试（2026-12-28 入册，尚未实测）\n\nGemini + Gemini Notebook（原 NotebookLM）搭全自动知识库：原始资料持续汇入一个笔记本，同一资料库生成年终汇报大纲、PPT、信息图、思维导图、双人播客、解说视频、报告、闪卡与简历亮点，回答带原文出处角标。\n\n来源：edisonZ @ai_edisonZ 2026-12-28 X 长文《Gemini + Notebook 搭全自动知识库：汇报、PPT、论文一键搞定（附指令）》。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理：工作流怎么搭",
+    "body": "1. **原始事实层**：长期维护一份 Google Doc，平时只追加日期/项目/产出/量化数据/问题/原链接，只放原始事实。\n2. **Notebook 层**：Doc 挂入笔记本自动同步；原始 PDF/报告独立挂入；提问只勾相关来源；Studio 生成 PPT/信息图/播客/思维导图，生成前写自定义要求。\n3. **Gemini 主站层**：发散复盘与下季度规划切回主站挂载笔记本。\n4. **自动写入三选一**：A Gemini Agent 定时只读追加；B Antigravity 扫 Git/周记脱敏追加（或官方 NotebookLM MCP）；C 手动追加+Docs 内 Gemini 规整。\n5. **注意**：已生成成品不随 Doc 自动刷新，交付前重新生成。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试：试用清单",
+    "body": "- [ ] 五分钟最小试用：3 份旧周报/PDF 生成信息图或 PPT\n- [ ] 抽查关键数字与角标出处，确认不编造\n- [ ] 建原始事实 Doc 挂入，验证同步与重新生成\n- [ ] 三条自动写入路线选一手动跑通（公司资料先脱敏）\n- [ ] 回填结论：哪个场景真省时，留用 / 放弃"
+   },
+   {
+    "id": "s4",
+    "title": "4. 避坑与定位",
+    "body": "- 未公开财报/客户隐私/核心代码不进个人版，脱敏或企业通道\n- Agent 只读+只追加，安全边界写死在提示词里\n- 刷新清聊天、中文小字错字、表格看串行——交付前人工核对\n- 只喂原始事实，防二手文案越洗越虚\n- 定位：**持续积累型知识库工作流**，价值在平时追加的习惯，不在一次性生成\n\n**试用结论**：（待补）"
    }
   ]
  }
