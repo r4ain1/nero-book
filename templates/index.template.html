@@ -2665,6 +2665,7 @@
         <button class="nav-tab" data-view="models" type="button">模型评测</button>
         <button class="nav-tab" data-view="timeline" type="button">时间线</button>
         <button class="nav-tab" data-view="trylist" type="button">开源待试</button>
+        <button class="nav-tab" data-view="yearend" type="button">年终盘点</button>
       </nav>
       <div class="nav-breadcrumb" id="readerBreadcrumb"></div>
 
@@ -2700,6 +2701,7 @@
     <button class="mobile-nav-tab" data-view="models" type="button"><span class="mnav-ico" aria-hidden="true">🧪</span><span>模型</span></button>
     <button class="mobile-nav-tab" data-view="timeline" type="button"><span class="mnav-ico" aria-hidden="true">⏱️</span><span>时间线</span></button>
     <button class="mobile-nav-tab" data-view="trylist" type="button"><span class="mnav-ico" aria-hidden="true">🧪</span><span>待试</span></button>
+    <button class="mobile-nav-tab" data-view="yearend" type="button"><span class="mnav-ico" aria-hidden="true">🏆</span><span>盘点</span></button>
   </nav>
 
   <!-- Global Search Modal -->
@@ -2740,7 +2742,8 @@
       { key: "tips", label: "02 实用技巧与提示词库", num: "02" },
       { key: "tools", label: "03 工具和解决方案", num: "03" },
       { key: "advanced", label: "04 进阶技巧与Agent集群", num: "04" },
-      { key: "trylist", label: "05 开源项目待试册", num: "05" }
+      { key: "trylist", label: "05 开源项目待试册", num: "05" },
+      { key: "yearend", label: "06 2026年终开源软件盘点", num: "06" }
     ];
 
     const state = {
@@ -2848,8 +2851,8 @@
         state.activeId = null;
         state.lastListView = view;
         try {
-          if (view === "trylist") {
-            if (window.location.hash !== "#trylist") history.replaceState(null, "", "#trylist");
+          if (view === "trylist" || view === "yearend") {
+            if (window.location.hash !== "#" + view) history.replaceState(null, "", "#" + view);
           } else if (window.location.hash) {
             history.replaceState(null, "", window.location.pathname + window.location.search);
           }
@@ -3102,7 +3105,7 @@
             <p class="hero-desc">完整收录全站 ${NERO_ITEMS.length} 篇实战指南（含图解教程）：从本地网络环境配置、AI 编程工具部署、WorkBuddy 斜杠调用、Skill 提效到多 Agent 工作流、Humanizer 去 AI 味、图表测评、Magpie 网关与 AI-Native 组织跃迁。支持 8~16 栏带鱼屏自适应。</p>
             <div class="hero-meta-pills">
               <span class="meta-pill">📚 共 <strong>${NERO_ITEMS.length}</strong> 篇实战指南</span>
-              <span class="meta-pill">🗂️ <strong>6</strong> 大专题板块</span>
+              <span class="meta-pill">🗂️ <strong>7</strong> 大专题板块</span>
               <span class="meta-pill" id="viewportColsPill">${getColCountLabel()}</span>
             </div>
           </div>
@@ -3835,6 +3838,49 @@
       };
     }
 
+
+    /* ===== 2026 年终开源软件盘点专栏 ===== */
+    function renderYearend() {
+      const items = NERO_ITEMS.filter(x => x.catKey === "yearend")
+        .sort((a, b) => Number(a.num) - Number(b.num));
+      const groups = [];
+      items.forEach(it => { if (!groups.includes(it.group)) groups.push(it.group); });
+      const totalStars = items.reduce((sum, it) => sum + Number(it.stars || 0), 0);
+      const card = (item) => `
+        <article class="try-card" data-open="${esc(item.id)}">
+          <div class="try-head">
+            <div class="try-cover cover-${esc(item.coverColor || 'amber')}"><span>#${esc(item.num)}</span>${getSvg(item.iconKey)}</div>
+            <div>
+              <h3 class="try-title">${esc(item.title)}</h3>
+              <div class="try-meta"><span>★ ${Number(item.stars || 0).toLocaleString()}</span><span>${esc(item.license || '')}</span><span>${esc(item.group || '')}</span></div>
+            </div>
+          </div>
+          <div class="try-quote">${esc(item.quote)}</div>
+          <div class="try-block"><h4>解决什么痛点</h4><p>${esc(item.pain || '')}</p></div>
+          <div class="try-block risk"><h4>风险与避坑</h4><ul>${(item.pitfall || []).slice(0, 2).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>
+          <div class="try-foot">
+            <a class="reader-link" href="${esc(item.sourceUrl)}" target="_blank" rel="noopener" data-try-link>项目仓库 ↗</a>
+            <span class="try-saved">点卡片看详情</span>
+          </div>
+        </article>`;
+      return `
+        <div class="try-hero">
+          <div class="try-kicker">06 · 2026 年终开源软件盘点</div>
+          <h2>24 款值得收藏的开源软件，整栏收好</h2>
+          <p>来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。已逐个核验仓库存在性、stars 与 license（2026-12-28），功能描述来自原帖、未逐一实测。整栏收藏，用到对应场景时再挑着试；试过觉得好用的，移入「开源待试」打分归档。</p>
+          <div class="try-stats">
+            <span class="try-stat">共 <b>${items.length}</b> 款</span>
+            <span class="try-stat">${groups.length} 大类</span>
+            <span class="try-stat">合计 ★ <b>${totalStars.toLocaleString()}</b></span>
+          </div>
+        </div>
+        ${groups.map(g => `
+          <h3 style="margin:26px 0 14px;font-size:20px;">${esc(g)}</h3>
+          <div class="try-grid nero-stagger">${items.filter(it => it.group === g).map(card).join("")}</div>
+        `).join("")}
+      `;
+    }
+
     function renderReader() {
       const item = NERO_ITEMS.find(x => x.id === state.activeId) || NERO_ITEMS[0];
       const saved = state.bookmarks.includes(item.id);
@@ -4026,6 +4072,7 @@
       else if (state.view === "models") content = renderModels();
       else if (state.view === "timeline") content = renderTimeline();
       else if (state.view === "trylist") content = renderTrylist();
+      else if (state.view === "yearend") content = renderYearend();
       else if (state.view === "reader") content = renderReader();
 
       content += `
@@ -4372,7 +4419,7 @@
 
     function syncFromHash() {
       const h = (window.location.hash || "").replace(/^#/, "").trim();
-      if (h === "models" || h === "cards" || h === "shelf" || h === "library" || h === "timeline" || h === "trylist") {
+      if (h === "models" || h === "cards" || h === "shelf" || h === "library" || h === "timeline" || h === "trylist" || h === "yearend") {
         state.view = h;
         state.activeId = null;
         return;

@@ -1019,7 +1019,7 @@
   "num": "20",
   "category": "00 文库总览与导航",
   "catKey": "overview",
-  "title": "Nero Book 全站 41 篇导览控制台",
+  "title": "Nero Book 全站 66 篇导览控制台",
   "badge": "总控台",
   "isNew": true,
   "date": "2026-12-26",
@@ -1043,15 +1043,15 @@
   "sections": [
    {
     "title": "一、Nero Book 全站定位与四阶阅读路线",
-    "body": "**定位**：Nero Book 全站 41 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
+    "body": "**定位**：Nero Book 全站 66 篇实战指南总览与阅读导航控制台 ｜ **全站收录**：**40 篇专题文章 + `/models` 模型评测页** ｜ **最近校对**：2026-12-26\n\nNero Book 旨在将分散在日常开发、科研自动化、办公提效与多 Agent 协作中的一线实践，沉淀为结构化、可复现的交互式手册。无论你是刚接触 AI 编程助手的新人，还是准备搭建多 Agent 蜂群与个人第二大脑的进阶玩家，都可以从本页快速定位目标章节。\n\n![小黑钉好四大分类索引卡片并绘制全站27篇阅读路线图](assets/xiaohei/00-nav-console.webp)"
    },
    {
     "title": "二、四大核心板块与 /models 评测专页架构",
-    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 41 篇导览控制台 + 主流大模型能力与方案对比专页 |"
+    "body": "| 板块模块 | 收录范围 | 核心定位与受众 | 重点覆盖主题 |\n|-|-|-|-|\n| **01 入门部署与基础概念** | `#01 - #06, #21`（共 7 篇） | 零基础上手、环境连通与核心概念扫盲 | 本地网络规则分流、Codex & WorkBuddy 协同、Agent 术语图解、Markdown 与斜杠命令、Google 账号安全 |\n| **02 实用技巧与提示词库** | `#07 - #12, #24, #25`（共 8 篇） | 日常高频提效、办公与科研自动化 | 职场高频 Skill、科研 Skill 追踪、Humanizer 去 AI 味、图表生成评测、Agent Reach、Gemini 只读辅助、PPT 实战红线 |\n| **03 工具和解决方案** | `#13 - #18, #26`（共 7 篇） | 本地/自建 AI 网关选型与 AI-Native 组织演进 | Easy CLI Proxy、One API / New API、Magpie 自动路由、共享额度熔断、SPU 组织跃迁方法论 |\n| **04 进阶技巧与 Agent 集群** | `#19, #22, #23, #32`（共 4 篇） | 深度玩家、多智能体编排与长期记忆底座 | Orca 多 Agent 蜂群 11+3 Bot 体系、Agent + Obsidian 本地第二大脑（OPC-OS 路线） |\n| **00 导览与 `/models` 评测** | `#20` + `/models` | 全站索引与大模型选型决策 | 全站 66 篇导览控制台 + 主流大模型能力与方案对比专页 |"
    },
    {
     "title": "三、全站 35 篇文档速查大盘",
-    "body": "下表汇总 Nero Book 全站全部 **41 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 41 篇导览控制台](#00-nav-console) | 本页：全站 41 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |\n| `#41` | 05 开源待试 | [Orca 灵动岛 & 声效副驾：顶部胶囊盯 Bot 开工/等你/完工（待试）](#05-orca-island-copilot) | Bot/群组分诊/24h 降噪/秒批（待试） |"
+    "body": "下表汇总 Nero Book 全站全部 **66 篇**文章，按五大板块与编号排列，点击篇名即可站内直达阅读：\n\n| 编号 | 所属板块 | 文章标题（点击站内直达） | 核心看点 |\n|-|-|-|-|\n| `#01` | 01 入门部署 | [01 入门部署与基础概念（章节导览）](#01-intro) | 01 板块阅读顺序与新人环境准备总览 |\n| `#02` | 01 入门部署 | [本地网络规则分流与多端工作区连通性指南](#01-flclash) | 规则分流、本地回环端口排查与多端连通性基础 |\n| `#03` | 01 入门部署 | [Codex 部署与 WorkBuddy 协同指南](#01-codex) | Codex 与 WorkBuddy 客户端安装、基础配置与协作闭环 |\n| `#04` | 01 入门部署 | [AI Agent 核心概念与行话图解通识手册](#01-agent-glossary) | Token、MCP、Skills、Context 等高频概念图解 |\n| `#05` | 01 入门部署 | [科研与质量团队 AI 实战：Codex 与 WorkBuddy 落地指南](#01-diagnosis-practice) | 生物医药研发与质量场景的一线落地案例拆解 |\n| `#06` | 01 入门部署 | [什么是 Markdown？一键让 WorkBuddy 部署并用 / 调用](#01-markdown-slash) | 零门槛掌握 Markdown 语法与斜杠指令封装 |\n| `#21` | 01 入门部署 | [谷歌账号（Gmail）安全登录、2FA 双重验证与全攻略](#01-gmail-account) · [4K 视频教程 (BV14BmdzrEk5)](https://www.bilibili.com/video/BV14BmdzrEk5) | 账密/2FA 登录、扫码验证应对、安全接管与 4K 视频教程 |\n| `#07` | 02 实用技巧 | [02 实用技巧与提示词库（总览导航）](#02-tips-index) | 02 板块高频 Skill 与提效工具总览 |\n| `#08` | 02 实用技巧 | [办公自动化：职场人高频 8 个 Skill 抄作业清单](#02-office-auto) | 文档、表格、演示文稿与公开网页信息结构化汇总 |\n| `#09` | 02 实用技巧 | [科研自动化 Skill 排行榜与追踪指南](#02-research-skill) | 高 Star 科研开源 Skill 追踪方法论与精选推荐 |\n| `#10` | 02 实用技巧 | [Humanizer：去掉 AI 塑料味，让汇报像人话](#02-humanizer) | 去除 AI 模板化表达、还原自然中文写作风格 |\n| `#11` | 02 实用技巧 | [图表 Skill 实测：Diagram Design vs Archify](#02-diagram-vs-archify) | 两大架构图/流程图生成 Skill 横向实测对比 |\n| `#12` | 02 实用技巧 | [Agent Reach：全网透视拉平信息差](#02-agent-reach) | 合规公开网页读取、RSS/API 提取与多源交叉核验 |\n| `#24` | 02 实用技巧 | [WorkBuddy 协同 Gemini 网页端多模态只读辅助（gemini-web-bot）](#02-gemini-web-bot) | 基于只读 MCP 工作流的多模态网页端协同辅助方案 |\n| `#25` | 02 实用技巧 | [Ref-to-PPTX：照着参考稿仿制可编辑 PPT 的开源 Skill](#02-ppt-master-ref) | 传参考稿 + 大纲，先 HTML 预览再导可编辑 PPTX（含效果示例与仓库说明） |\n| `#13` | 03 工具方案 | [03 工具和解决方案：AI 网关选型总览](#03-tools-index) | 多协议 API 网关与本地模型管理方案选型对比 |\n| `#14` | 03 工具方案 | [Easy CLI Proxy：Windows 本地接口聚合网关](#03-easy-cli-proxy) | 127.0.0.1 图形化接口聚合，单机零配置文件上手 |\n| `#15` | 03 工具方案 | [One API / New API：服务器与 NAS 自建中转站](#03-one-api) | Docker 自建多端标准 API Key 分发与团队额度审计 |\n| `#16` | 03 工具方案 | [Magpie（喜鹊）：本机 AI 网关与自动路由调度器](#03-magpie) | 5 种智能路由策略、多 Key 故障转移与本地 Ollama 纳管 |\n| `#17` | 03 工具方案 | [组织优化（章节导览）](#03-org-index) | AI 时代组织架构演进与流程重塑专题入口 |\n| `#18` | 03 工具方案 | [AI-Native 组织跃迁指南（科研服务实战落地版）](#03-ai-native-org) | SPU 超级个体、`U = P ^ S` 模型与四条线数字化 SOP |\n| `#26` | 03 工具方案 | [多成员共享额度监控与防超额熔断（agy-family）](#03-agy-family) | 多成员共享额度池监控、状态授权与熔断保护方案 |\n| `#27` | 03 工具方案 | [操控浏览器全景指南：背景、痛点、高星对比与双端选型](#03-browser-automation) | 浏览器 Agent vs CUA、五强横评、26 个高星开源榜与 Chrome 内置 Gemini 启用要点 |\n| `#19` | 04 进阶集群 | [04 进阶技巧与Agent集群（章节导览）](#04-agent-swarm) | 多 Agent 协同、自定义 Skill 与自动化管线导览 |\n| `#22` | 04 进阶集群 | [Orca 多 Agent 蜂群工作台与 11+3 Bot 实战体系](#04-orca-bots) | 通用企业级数字员工 Bot 矩阵与跨端协作架构 |\n| `#23` | 04 进阶集群 | [Agent + Obsidian 本地第二大脑实战（OPC-OS 与 WorkBuddy 路线）](#04-opc-second-brain) | 本地知识图谱沉淀、记忆闭环与零复杂授权直连 |\n| `#32` | 04 进阶集群 | [如何稳定做出高质量 AI 短片？拆解 Orca 视频工作流（木渡川）](#04-orca-video-workflow) | Orca + Obsidian 五层底座、多模型协同与 6 步 AI 短片管线 |\n| `#20` | 00 导览 | [Nero Book 全站 66 篇导览控制台](#00-nav-console) | 本页：全站 66 篇目录索引、阅读路线与共建入口 |\n\n> **延伸评测**：想对比各大模型能力榜与算力方案？请访问站内 **`/models` 模型评测专页**。\n| `#33` | 03 工具和解决方案 | [钉钉 dws CLI：一句话发给 AI，解锁钉钉办公超能力](#03-dingtalk-dws-sheet) | dws 安装授权、8-Sheet 通用坐标、3 条 AI 自动填报 Prompt 与交互式生成器 |\n| `#28` | 05 开源待试 | [Aggregator：免费代理池构建工具（待试）](#05-aggregator) | 多源爬取 + 自动测活 + 多格式订阅转换（待试） |\n| `#29` | 05 开源待试 | [Lucian UX/UI：480 个组件喂给 AI 写页面的 Skill（待试）](#05-lucian-uxui) | 480 个现成交互组件库供 Agent 挑选移植（待试） |\n| `#30` | 05 开源待试 | [Gemini DemoLab：deep-research + research-visuals 官方 Skill（待试）](#05-gemini-demolab) | 并行深度研究与研究报告视觉配图 Skill（待试） |\n| `#31` | 05 开源待试 | [Cinetic：让 Agent 用代码拍电影级发布视频（待试）](#05-cinetic) | 一句话简报产出可编辑电影级发布短片与源码（待试） |\n| `#34` | 05 开源待试 | [Guwen Cinema Studio：用 Google Flow 积分拍 4:3 古文微电影的开源 Skill（待试）](#05-guwen-cinema-studio) | Flow 原生尾帧接力、声线锁、双语速记与 6 套古文蓝图（待试） |\n| `#35` | 05 开源待试 | [PaperVizAgent（原 PaperBanana）：Google Research 科研绘图五 Agent 框架（待试）](#05-papervizagent) | 五 Agent 闭环与 Streamlit 2K/4K 学术插图生成（待试） |\n| `#36` | 05 开源待试 | [Oil Video：白板/界面解说动效视频 Skill，自带查错与局部重渲（待试）](#05-oil-video) | 白板/macOS/iOS 界面解说 + 16 类查错 + 局部重渲（待试） |\n| `#37` | 05 开源待试 | [apple-design：把苹果流体界面规范喂给 AI 的 Skill（待试）](#05-apple-design) | WWDC 流体界面规则喂给 AI（待试） |\n| `#38` | 05 开源待试 | [BrimDeck：Windows 11 顶部灵动岛，AI 额度/Agent 状态/通知一岛看全（待试）](#05-brimdeck) | AI 额度/Agent 审批/通知/邮箱一岛看全（待试） |\n| `#39` | 05 开源待试 | [OpenUU：网易 UU 远程开源平替，单应用窗口拉到本地（待试）](#05-openuu) | 单应用窗口远控/直连高码率/可自建中继（待试） |\n| `#40` | 05 开源待试 | [Freecode + FreeCode2API：广告换免费 DeepSeek，反代进自己的工具（待试）](#05-freecode) | 广告+数据授权换免费/第三方逆向反代（待试） |\n| `#41` | 05 开源待试 | [Orca 灵动岛 & 声效副驾：顶部胶囊盯 Bot 开工/等你/完工（待试）](#05-orca-island-copilot) | Bot/群组分诊/24h 降噪/秒批（待试） |"
    },
    {
     "title": "四、阅读建议与开源共建指南",
@@ -2378,6 +2378,1398 @@
     "id": "s4",
     "title": "4. 避坑与定位",
     "body": "- 网页自动化有账号风控/封号风险，README 自带明确警告，先读再试\n- 对话与代码进 Google 与 Gemini 历史，密钥敏感文件绝不发送\n- 依赖网页结构，随时可能因改版失效，不做关键工作唯一通道\n- 「三倍」为帖子夸张说法，增幅因人而异，未实测\n- 定位：**额度不够时的备胎通道**，不是官方 API 的替代品\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-argus",
+  "num": "43",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "系统与桌面",
+  "title": "Argus：现代化 Windows 任务管理器（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 40474,
+  "license": "AGPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」系统与桌面类第 1 款；先整栏收藏，用到时再挑着试",
+  "quote": "现代化 Windows 任务管理器：CPU/内存/显卡/磁盘、性能历史、网络连接、占用文件的进程",
+  "pain": "Windows 自带任务管理器信息密度低，查占用文件的进程、网络连接要切多个工具",
+  "principle": "Rust 实现，2026-10-12 建仓，AGPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "AGPL-3.0；系统级工具权限高，装前审来源，只认官方 Release",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/Ray-lea/Argus",
+  "coverTitle": "Argus",
+  "coverSub": "系统与桌面 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 系统与桌面  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nArgus（[Ray-lea/Argus](https://github.com/Ray-lea/Argus)，AGPL-3.0，入栏时 40,474 stars，Rust，2026-10-12 建仓）。现代化 Windows 任务管理器：CPU/内存/显卡/磁盘、性能历史、网络连接、占用文件的进程。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Windows 自带任务管理器信息密度低，查占用文件的进程、网络连接要切多个工具\n- **技术底子**：Rust 实现，AGPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- AGPL-3.0；系统级工具权限高，装前审来源，只认官方 Release\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-arke",
+  "num": "44",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "系统与桌面",
+  "title": "Arke：文件管理器替代品（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 29110,
+  "license": "AGPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」系统与桌面类第 2 款；先整栏收藏，用到时再挑着试",
+  "quote": "文件管理器替代品：读取/排序/缩略图/搜索走后台线程，双栏+标签页，大文件夹不卡",
+  "pain": "资源管理器打开大文件夹卡顿、搜索慢，双栏对照操作缺失",
+  "principle": "Rust 实现，2026-11-08 建仓，AGPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "AGPL-3.0；新项目（2026-11 建仓），文件操作类工具先备份再当主力",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/Koimsurai/Arke",
+  "coverTitle": "Arke",
+  "coverSub": "系统与桌面 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 系统与桌面  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nArke（[Koimsurai/Arke](https://github.com/Koimsurai/Arke)，AGPL-3.0，入栏时 29,110 stars，Rust，2026-11-08 建仓）。文件管理器替代品：读取/排序/缩略图/搜索走后台线程，双栏+标签页，大文件夹不卡。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：资源管理器打开大文件夹卡顿、搜索慢，双栏对照操作缺失\n- **技术底子**：Rust 实现，AGPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- AGPL-3.0；新项目（2026-11 建仓），文件操作类工具先备份再当主力\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-openlogi",
+  "num": "45",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "系统与桌面",
+  "title": "OpenLogi：罗技鼠标配置开源替代（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 27833,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」系统与桌面类第 3 款；先整栏收藏，用到时再挑着试",
+  "quote": "罗技鼠标配置开源替代：改按键/DPI/滚轮模式/快捷手势，无需注册账号，配置存本地",
+  "pain": "罗技官方软件要注册账号、臃肿，配置上云不放心",
+  "principle": "Rust 实现，2026-05-24 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "只支持罗技设备且型号覆盖需核对；驱动级配置改前记原设置",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/AprilNEA/OpenLogi",
+  "coverTitle": "OpenLogi",
+  "coverSub": "系统与桌面 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 系统与桌面  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nOpenLogi（[AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi)，Apache-2.0，入栏时 27,833 stars，Rust，2026-05-24 建仓）。罗技鼠标配置开源替代：改按键/DPI/滚轮模式/快捷手势，无需注册账号，配置存本地。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：罗技官方软件要注册账号、臃肿，配置上云不放心\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 只支持罗技设备且型号覆盖需核对；驱动级配置改前记原设置\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-mangodisk",
+  "num": "46",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "系统与桌面",
+  "title": "MangoDisk：磁盘占用可视化（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 7778,
+  "license": "GPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」系统与桌面类第 4 款；先整栏收藏，用到时再挑着试",
+  "quote": "磁盘占用可视化：找大文件/重复文件/缓存，集成软件卸载与启动项管理",
+  "pain": "C 盘爆红不知道谁占的，清理工具多带广告捆绑",
+  "principle": "Rust 实现，2026-08-01 建仓，GPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "GPL-3.0；删除/卸载/启动项都是破坏性操作，先看清再点",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/harry0703/MangoDisk",
+  "coverTitle": "MangoDisk",
+  "coverSub": "系统与桌面 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 系统与桌面  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nMangoDisk（[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)，GPL-3.0，入栏时 7,778 stars，Rust，2026-08-01 建仓）。磁盘占用可视化：找大文件/重复文件/缓存，集成软件卸载与启动项管理。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：C 盘爆红不知道谁占的，清理工具多带广告捆绑\n- **技术底子**：Rust 实现，GPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- GPL-3.0；删除/卸载/启动项都是破坏性操作，先看清再点\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-smooth",
+  "num": "47",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "系统与桌面",
+  "title": "Smooth：Rust 重设计的 Windows 11 任务栏、开始菜单与窗口切换界面（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 9350,
+  "license": "GPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」系统与桌面类第 5 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 重设计的 Windows 11 任务栏、开始菜单与窗口切换界面",
+  "pain": "Win11 任务栏/开始菜单定制受限、操作别扭",
+  "principle": "Rust 实现，2026-12-24 建仓，GPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "2026-12-24 刚建仓，极新；替换系统 Shell 组件，兼容性与回滚先想清",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/fursonek/smooth",
+  "coverTitle": "Smooth",
+  "coverSub": "系统与桌面 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 系统与桌面  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nSmooth（[fursonek/smooth](https://github.com/fursonek/smooth)，GPL-3.0，入栏时 9,350 stars，Rust，2026-12-24 建仓）。Rust 重设计的 Windows 11 任务栏、开始菜单与窗口切换界面。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Win11 任务栏/开始菜单定制受限、操作别扭\n- **技术底子**：Rust 实现，GPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 2026-12-24 刚建仓，极新；替换系统 Shell 组件，兼容性与回滚先想清\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-pecofence",
+  "num": "48",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "系统与桌面",
+  "title": "PecoFence：Windows 桌面分区收纳，对标付费的 Stardock Fences（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 2260,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」系统与桌面类第 6 款；先整栏收藏，用到时再挑着试",
+  "quote": "Windows 桌面分区收纳，对标付费的 Stardock Fences",
+  "pain": "桌面图标越堆越乱，分区收纳的成熟方案要付费",
+  "principle": "Rust 实现，2026-09-13 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "常驻桌面层工具，注意与现有桌面软件冲突与资源占用",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/DayuanJiang/PecoFence",
+  "coverTitle": "PecoFence",
+  "coverSub": "系统与桌面 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 系统与桌面  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nPecoFence（[DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence)，Apache-2.0，入栏时 2,260 stars，Rust，2026-09-13 建仓）。Windows 桌面分区收纳，对标付费的 Stardock Fences。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：桌面图标越堆越乱，分区收纳的成熟方案要付费\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 常驻桌面层工具，注意与现有桌面软件冲突与资源占用\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-hatchzip",
+  "num": "49",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "文件与下载",
+  "title": "HatchZip：原地解压工具（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 4159,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」文件与下载类第 7 款；先整栏收藏，用到时再挑着试",
+  "quote": "原地解压工具：边解压边释放压缩包占用空间",
+  "pain": "大压缩包解压时磁盘要同时容纳包+解出文件，空间不够就失败",
+  "principle": "Rust 实现，2026-10-21 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "原帖提醒修改前备份；原地释放涉及删包，中断可能损坏，先拿副本试",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/xevrion/hatchzip",
+  "coverTitle": "HatchZip",
+  "coverSub": "文件与下载 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 文件与下载  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nHatchZip（[xevrion/hatchzip](https://github.com/xevrion/hatchzip)，Apache-2.0，入栏时 4,159 stars，Rust，2026-10-21 建仓）。原地解压工具：边解压边释放压缩包占用空间。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：大压缩包解压时磁盘要同时容纳包+解出文件，空间不够就失败\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 原帖提醒修改前备份；原地释放涉及删包，中断可能损坏，先拿副本试\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-mister-download-manager",
+  "num": "50",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "文件与下载",
+  "title": "Mister Download Manager：Rust 下载管理器（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 27623,
+  "license": "GPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」文件与下载类第 8 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 下载管理器：浏览器扩展、批量添加、BT/磁力、NAS 远程管理，覆盖 IDM 常见场景",
+  "pain": "IDM 付费且界面老旧，免费替代功能分散",
+  "principle": "Rust 实现，2026-10-29 建仓，GPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "GPL-3.0；下载内容版权自负，浏览器扩展权限先审",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/anefzaoui/misterdownloadmanager",
+  "coverTitle": "Mister Download Manager",
+  "coverSub": "文件与下载 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 文件与下载  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nMister Download Manager（[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)，GPL-3.0，入栏时 27,623 stars，Rust，2026-10-29 建仓）。Rust 下载管理器：浏览器扩展、批量添加、BT/磁力、NAS 远程管理，覆盖 IDM 常见场景。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：IDM 付费且界面老旧，免费替代功能分散\n- **技术底子**：Rust 实现，GPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- GPL-3.0；下载内容版权自负，浏览器扩展权限先审\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-filee",
+  "num": "51",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "文件与下载",
+  "title": "Filee：文件格式转换（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 40146,
+  "license": "MIT",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」文件与下载类第 9 款；先整栏收藏，用到时再挑着试",
+  "quote": "文件格式转换：图片/音频/视频/电子书/PDF/Office 等 300+ 格式，本地完成",
+  "pain": "格式转换网站要上传文件，隐私与大小都受限",
+  "principle": "C# 实现，2026-09-29 建仓，MIT 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "300+ 格式为作者宣称，逐个格式质量需实测；大文件转换耗时",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/KnifeLemon/Filee",
+  "coverTitle": "Filee",
+  "coverSub": "文件与下载 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 文件与下载  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nFilee（[KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)，MIT，入栏时 40,146 stars，C#，2026-09-29 建仓）。文件格式转换：图片/音频/视频/电子书/PDF/Office 等 300+ 格式，本地完成。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：格式转换网站要上传文件，隐私与大小都受限\n- **技术底子**：C# 实现，MIT 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 300+ 格式为作者宣称，逐个格式质量需实测；大文件转换耗时\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-青简",
+  "num": "52",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "办公与效率",
+  "title": "青简：Rust 中文输入法（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 8674,
+  "license": "GPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」办公与效率类第 10 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 中文输入法：全拼/双拼/五笔/整句输入/智能纠错/习惯学习，本地处理，候选词可显示外语译词",
+  "pain": "主流输入法云同步与隐私争议，本地化选择少",
+  "principle": "Rust 实现，2026-09-07 建仓，GPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "GPL-3.0；输入法是最高权限输入通道，词库与学习数据去向先审",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/qingjian-team/qingjian",
+  "coverTitle": "青简",
+  "coverSub": "办公与效率 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 办公与效率  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\n青简（[qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)，GPL-3.0，入栏时 8,674 stars，Rust，2026-09-07 建仓）。Rust 中文输入法：全拼/双拼/五笔/整句输入/智能纠错/习惯学习，本地处理，候选词可显示外语译词。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：主流输入法云同步与隐私争议，本地化选择少\n- **技术底子**：Rust 实现，GPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- GPL-3.0；输入法是最高权限输入通道，词库与学习数据去向先审\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-hex",
+  "num": "53",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "办公与效率",
+  "title": "Hex：本地 AI 语音输入（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 12193,
+  "license": "MIT",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」办公与效率类第 11 款；先整栏收藏，用到时再挑着试",
+  "quote": "本地 AI 语音输入：Whisper/Qwen3-ASR 本机转文字，会议转录与 AI 查询会议记录",
+  "pain": "语音输入多走云端，会议记录隐私与离线可用性差",
+  "principle": "Rust 实现，2026-07-17 建仓，MIT 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "模型下载体积与本机算力要求需实测；中文识别质量自测",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/anomalyco/hex",
+  "coverTitle": "Hex",
+  "coverSub": "办公与效率 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 办公与效率  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nHex（[anomalyco/hex](https://github.com/anomalyco/hex)，MIT，入栏时 12,193 stars，Rust，2026-07-17 建仓）。本地 AI 语音输入：Whisper/Qwen3-ASR 本机转文字，会议转录与 AI 查询会议记录。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：语音输入多走云端，会议记录隐私与离线可用性差\n- **技术底子**：Rust 实现，MIT 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 模型下载体积与本机算力要求需实测；中文识别质量自测\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-quiet",
+  "num": "54",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "办公与效率",
+  "title": "Quiet：Rust 本地笔记（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 4753,
+  "license": "MIT",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」办公与效率类第 12 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 本地笔记：普通文件存笔记，Markdown、自托管同步、供 AI 整理的命令行工具",
+  "pain": "笔记软件锁定格式/云端，AI 参与整理不方便",
+  "principle": "Rust 实现，2026-11-01 建仓，MIT 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "新项目（2026-11 建仓）；自托管同步要自己维护备份",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/s1dashu/quiet-md",
+  "coverTitle": "Quiet",
+  "coverSub": "办公与效率 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 办公与效率  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nQuiet（[s1dashu/quiet-md](https://github.com/s1dashu/quiet-md)，MIT，入栏时 4,753 stars，Rust，2026-11-01 建仓）。Rust 本地笔记：普通文件存笔记，Markdown、自托管同步、供 AI 整理的命令行工具。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：笔记软件锁定格式/云端，AI 参与整理不方便\n- **技术底子**：Rust 实现，MIT 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 新项目（2026-11 建仓）；自托管同步要自己维护备份\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-kensaku",
+  "num": "55",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "办公与效率",
+  "title": "Kensaku：本地内容搜索（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 2249,
+  "license": "MIT",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」办公与效率类第 13 款；先整栏收藏，用到时再挑着试",
+  "quote": "本地内容搜索：搜文档/代码/截图文字，集成 OCR、语义搜索与 MCP 接口",
+  "pain": "本机文件散落，系统搜索搜不到截图文字与语义",
+  "principle": "Rust 实现，2026-10-24 建仓，MIT 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "索引范围与隐私边界先定；OCR/语义模型资源占用实测",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/yjid/kensaku",
+  "coverTitle": "Kensaku",
+  "coverSub": "办公与效率 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 办公与效率  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nKensaku（[yjid/kensaku](https://github.com/yjid/kensaku)，MIT，入栏时 2,249 stars，Rust，2026-10-24 建仓）。本地内容搜索：搜文档/代码/截图文字，集成 OCR、语义搜索与 MCP 接口。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：本机文件散落，系统搜索搜不到截图文字与语义\n- **技术底子**：Rust 实现，MIT 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 索引范围与隐私边界先定；OCR/语义模型资源占用实测\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-pdfcraft",
+  "num": "56",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "办公与效率",
+  "title": "PdfCraft：Rust PDF 工具（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 24703,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」办公与效率类第 14 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust PDF 工具：阅读/搜索/批注/表单/页面整理/合并拆分，命令行与 MCP 接口",
+  "pain": "PDF 工具要么付费订阅要么功能残缺，批处理难",
+  "principle": "Rust 实现，2026-09-30 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "表单/批注兼容性对重要文件先验证；MCP 接口权限范围先审",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/storytold/pdfcraft",
+  "coverTitle": "PdfCraft",
+  "coverSub": "办公与效率 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 办公与效率  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nPdfCraft（[storytold/pdfcraft](https://github.com/storytold/pdfcraft)，Apache-2.0，入栏时 24,703 stars，Rust，2026-09-30 建仓）。Rust PDF 工具：阅读/搜索/批注/表单/页面整理/合并拆分，命令行与 MCP 接口。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：PDF 工具要么付费订阅要么功能残缺，批处理难\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 表单/批注兼容性对重要文件先验证；MCP 接口权限范围先审\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-wordcraft",
+  "num": "57",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "办公与效率",
+  "title": "WordCraft：Rust 重做的 Word 类工具（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 19756,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」办公与效率类第 15 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 重做的 Word 类工具：DOCX 读写/排版/格式转换/PDF 导出/命令行批处理",
+  "pain": "Word 订阅成本与批处理自动化门槛",
+  "principle": "Rust 实现，2026-10-07 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "原帖提醒重要文档先验证兼容性；复杂排版还原度是最大未知数",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/storytold/wordcraft",
+  "coverTitle": "WordCraft",
+  "coverSub": "办公与效率 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 办公与效率  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nWordCraft（[storytold/wordcraft](https://github.com/storytold/wordcraft)，Apache-2.0，入栏时 19,756 stars，Rust，2026-10-07 建仓）。Rust 重做的 Word 类工具：DOCX 读写/排版/格式转换/PDF 导出/命令行批处理。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Word 订阅成本与批处理自动化门槛\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 原帖提醒重要文档先验证兼容性；复杂排版还原度是最大未知数\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-photocraft",
+  "num": "58",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "图片、视频与音乐",
+  "title": "PhotoCraft：Rust 图像编辑（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 86380,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」图片、视频与音乐类第 16 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 图像编辑：图层/蒙版/滤镜/选区/PSD 读写/GPU 加速/MCP 修图，榜单 Star 最高",
+  "pain": "Photoshop 订阅贵，免费替代 PSD 兼容与性能参差",
+  "principle": "Rust 实现，2026-09-30 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "86K stars 涨速异常快，成熟度别只看星数；PSD 复杂文件兼容先测",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/storytold/photocraft",
+  "coverTitle": "PhotoCraft",
+  "coverSub": "图片、视频与音乐 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 图片、视频与音乐  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nPhotoCraft（[storytold/photocraft](https://github.com/storytold/photocraft)，Apache-2.0，入栏时 86,380 stars，Rust，2026-09-30 建仓）。Rust 图像编辑：图层/蒙版/滤镜/选区/PSD 读写/GPU 加速/MCP 修图，榜单 Star 最高。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Photoshop 订阅贵，免费替代 PSD 兼容与性能参差\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 86K stars 涨速异常快，成熟度别只看星数；PSD 复杂文件兼容先测\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-lightcraft",
+  "num": "59",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "图片、视频与音乐",
+  "title": "LightCraft：Lightroom 式照片管理（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 17360,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」图片、视频与音乐类第 17 款；先整栏收藏，用到时再挑着试",
+  "quote": "Lightroom 式照片管理：RAW 处理、曝光/色彩调整、非破坏性编辑，与 PhotoCraft 同团队",
+  "pain": "Lightroom 订阅与目录锁定，RAW 工作流迁移成本高",
+  "principle": "Rust 实现，2026-09-30 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "RAW 机型覆盖与色彩管线需实测；图库迁移先备份目录",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/storytold/lightcraft",
+  "coverTitle": "LightCraft",
+  "coverSub": "图片、视频与音乐 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 图片、视频与音乐  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nLightCraft（[storytold/lightcraft](https://github.com/storytold/lightcraft)，Apache-2.0，入栏时 17,360 stars，Rust，2026-09-30 建仓）。Lightroom 式照片管理：RAW 处理、曝光/色彩调整、非破坏性编辑，与 PhotoCraft 同团队。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Lightroom 订阅与目录锁定，RAW 工作流迁移成本高\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- RAW 机型覆盖与色彩管线需实测；图库迁移先备份目录\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-concat",
+  "num": "60",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "图片、视频与音乐",
+  "title": "Concat：开源视频剪辑软件（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 30034,
+  "license": "AGPL-3.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」图片、视频与音乐类第 18 款；先整栏收藏，用到时再挑着试",
+  "quote": "开源视频剪辑软件：Windows/macOS/Linux/Android，目前测试阶段",
+  "pain": "剪辑软件要么付费要么学习曲线陡，跨端选择少",
+  "principle": "Rust 实现，2026-08-25 建仓，AGPL-3.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "AGPL-3.0；明确测试阶段，重要项目别押；导出编码质量实测",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/jub0t/Concat",
+  "coverTitle": "Concat",
+  "coverSub": "图片、视频与音乐 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 图片、视频与音乐  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nConcat（[jub0t/Concat](https://github.com/jub0t/Concat)，AGPL-3.0，入栏时 30,034 stars，Rust，2026-08-25 建仓）。开源视频剪辑软件：Windows/macOS/Linux/Android，目前测试阶段。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：剪辑软件要么付费要么学习曲线陡，跨端选择少\n- **技术底子**：Rust 实现，AGPL-3.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- AGPL-3.0；明确测试阶段，重要项目别押；导出编码质量实测\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-spotifast",
+  "num": "61",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "图片、视频与音乐",
+  "title": "Spotifast：Rust 第三方 Spotify 客户端（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 12776,
+  "license": "MIT",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」图片、视频与音乐类第 19 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 第三方 Spotify 客户端：音乐库/播放列表/均衡器/可视化",
+  "pain": "官方客户端臃肿，轻量替代少",
+  "principle": "Rust 实现，2026-08-27 建仓，MIT 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "播放仍需 Spotify Premium（原帖注明）；第三方客户端有账号/ToS 风险",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/crmne/spotifast",
+  "coverTitle": "Spotifast",
+  "coverSub": "图片、视频与音乐 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 图片、视频与音乐  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nSpotifast（[crmne/spotifast](https://github.com/crmne/spotifast)，MIT，入栏时 12,776 stars，Rust，2026-08-27 建仓）。Rust 第三方 Spotify 客户端：音乐库/播放列表/均衡器/可视化。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：官方客户端臃肿，轻量替代少\n- **技术底子**：Rust 实现，MIT 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 播放仍需 Spotify Premium（原帖注明）；第三方客户端有账号/ToS 风险\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-rscode",
+  "num": "62",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "程序员与 AI 工具",
+  "title": "RSCode：Rust+GPUI 重写的 VS Code 工作台与编辑器，扩展宿主兼容 VS Code 插件生态（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 16588,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」程序员与 AI 工具类第 20 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust+GPUI 重写的 VS Code 工作台与编辑器，扩展宿主兼容 VS Code 插件生态",
+  "pain": "VS Code 资源占用与遥测争议，原生性能编辑器选择少",
+  "principle": "Rust 实现，2026-11-25 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "2026-11 刚建仓；插件兼容宣称需逐个实测，别直接迁主力环境",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/rokartur/rscode",
+  "coverTitle": "RSCode",
+  "coverSub": "程序员与 AI 工具 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 程序员与 AI 工具  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nRSCode（[rokartur/rscode](https://github.com/rokartur/rscode)，Apache-2.0，入栏时 16,588 stars，Rust，2026-11-25 建仓）。Rust+GPUI 重写的 VS Code 工作台与编辑器，扩展宿主兼容 VS Code 插件生态。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：VS Code 资源占用与遥测争议，原生性能编辑器选择少\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 2026-11 刚建仓；插件兼容宣称需逐个实测，别直接迁主力环境\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-dbx",
+  "num": "63",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "程序员与 AI 工具",
+  "title": "DBX：跨平台数据库客户端（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 34766,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」程序员与 AI 工具类第 21 款；先整栏收藏，用到时再挑着试",
+  "quote": "跨平台数据库客户端：100+ 数据库（MySQL/PostgreSQL/SQLite/Redis/MongoDB 等），AI 助手与 MCP 服务",
+  "pain": "数据库客户端多为付费或单库种，AI/MCP 集成少",
+  "principle": "Rust 实现，2026-04-29 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "连生产库前先审权限与 AI 数据去向；100+ 库种为作者宣称",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/t8y2/dbx",
+  "coverTitle": "DBX",
+  "coverSub": "程序员与 AI 工具 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 程序员与 AI 工具  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nDBX（[t8y2/dbx](https://github.com/t8y2/dbx)，Apache-2.0，入栏时 34,766 stars，Rust，2026-04-29 建仓）。跨平台数据库客户端：100+ 数据库（MySQL/PostgreSQL/SQLite/Redis/MongoDB 等），AI 助手与 MCP 服务。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：数据库客户端多为付费或单库种，AI/MCP 集成少\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 连生产库前先审权限与 AI 数据去向；100+ 库种为作者宣称\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-kiri",
+  "num": "64",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "程序员与 AI 工具",
+  "title": "Kiri：Rust 容器运行时（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 19465,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」程序员与 AI 工具类第 22 款；先整栏收藏，用到时再挑着试",
+  "quote": "Rust 容器运行时：实现 Docker Engine API，可继续用 Docker 命令/Compose/Buildx",
+  "pain": "Docker Desktop 资源占用与授权问题，轻量运行时选择少",
+  "principle": "Rust 实现，2026-11-02 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "新项目（2026-11 建仓）；复杂场景兼容性需验证，别直接上生产",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/libracoder/kiri",
+  "coverTitle": "Kiri",
+  "coverSub": "程序员与 AI 工具 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 程序员与 AI 工具  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nKiri（[libracoder/kiri](https://github.com/libracoder/kiri)，Apache-2.0，入栏时 19,465 stars，Rust，2026-11-02 建仓）。Rust 容器运行时：实现 Docker Engine API，可继续用 Docker 命令/Compose/Buildx。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Docker Desktop 资源占用与授权问题，轻量运行时选择少\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 新项目（2026-11 建仓）；复杂场景兼容性需验证，别直接上生产\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-deskdive",
+  "num": "65",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "程序员与 AI 工具",
+  "title": "DeskDive：为 Codex/Claude Code 等 AI 助手提供看屏幕/点击/输入的电脑操作能力，带人工接管与高风险确认（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 6735,
+  "license": "Apache-2.0",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」程序员与 AI 工具类第 23 款；先整栏收藏，用到时再挑着试",
+  "quote": "为 Codex/Claude Code 等 AI 助手提供看屏幕/点击/输入的电脑操作能力，带人工接管与高风险确认",
+  "pain": "AI 助手缺 GUI 操作能力，现有方案权限控制粗",
+  "principle": "Rust 实现，2026-12-15 建仓，Apache-2.0 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "2026-12-15 刚建仓；电脑操作=最高权限，先隔离环境试，确认机制逐项验",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/lymvista/DeskDive",
+  "coverTitle": "DeskDive",
+  "coverSub": "程序员与 AI 工具 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 程序员与 AI 工具  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nDeskDive（[lymvista/DeskDive](https://github.com/lymvista/DeskDive)，Apache-2.0，入栏时 6,735 stars，Rust，2026-12-15 建仓）。为 Codex/Claude Code 等 AI 助手提供看屏幕/点击/输入的电脑操作能力，带人工接管与高风险确认。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：AI 助手缺 GUI 操作能力，现有方案权限控制粗\n- **技术底子**：Rust 实现，Apache-2.0 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 2026-12-15 刚建仓；电脑操作=最高权限，先隔离环境试，确认机制逐项验\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "id": "06-winshun",
+  "num": "66",
+  "category": "06 2026年终开源软件盘点",
+  "catKey": "yearend",
+  "group": "程序员与 AI 工具",
+  "title": "Win顺：中文 Windows 搜索（年终盘点）",
+  "badge": "盘点",
+  "isNew": true,
+  "date": "2026-12-28",
+  "tryStatus": "待试",
+  "stars": 2593,
+  "license": "MIT",
+  "starsDate": "2026-12-28",
+  "originAuthor": "Denzii @denziideng（X）",
+  "originUrl": "https://x.com/denziideng/status/2137343894086172990",
+  "who": "「2026 年终盘点」程序员与 AI 工具类第 24 款；先整栏收藏，用到时再挑着试",
+  "quote": "中文 Windows 搜索：双击 Ctrl 呼出，拼音首字母搜文件、Office/PDF 全文搜索、快速启动、剪贴板历史",
+  "pain": "Windows 自带搜索慢且不支持拼音首字母，全文搜索弱",
+  "principle": "C++ 实现，2026-10-08 建仓，MIT 开源。功能描述来自原帖盘点（2026-12-28），仓库存在性、stars、license 已核验，实际效果未实测。",
+  "how": [
+   "用到对应场景时再装：只认 GitHub Releases 并校验来源",
+   "先小范围试（副本/样例/非主力环境），确认兼容性与资源占用",
+   "觉得好用就移到「开源待试」正式打分归档"
+  ],
+  "pitfall": [
+   "全局快捷键与剪贴板历史涉及隐私，索引范围先定",
+   "盘点帖功能宣称未逐一实测，stars 涨速快不等于成熟"
+  ],
+  "coverColor": "amber",
+  "iconKey": "star",
+  "score": 0,
+  "sourceUrl": "https://github.com/LingCore/WinShun",
+  "coverTitle": "Win顺",
+  "coverSub": "程序员与 AI 工具 · 年终盘点",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入栏：它是什么",
+    "body": "**分类**：06 2026年终开源软件盘点 · 程序员与 AI 工具  \n**状态**：整栏收藏（2026-12-28 入栏，尚未实测）\n\nWin顺（[LingCore/WinShun](https://github.com/LingCore/WinShun)，MIT，入栏时 2,593 stars，C++，2026-10-08 建仓）。中文 Windows 搜索：双击 Ctrl 呼出，拼音首字母搜文件、Office/PDF 全文搜索、快速启动、剪贴板历史。\n\n来源：Denzii @denziideng 2026-12-28 X 帖《2026 年终盘点：25 款值得收藏的开源软件》（正文实际编号 24 款）。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理与定位",
+    "body": "- **解决什么痛点**：Windows 自带搜索慢且不支持拼音首字母，全文搜索弱\n- **技术底子**：C++ 实现，MIT 开源，仓库活跃度以 GitHub 为准。\n- **定位**：盘点收藏款，用到时再挑着试，不必逐个装。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试",
+    "body": "- [ ] 用到对应场景时只认官方 Release 安装\n- [ ] 先小范围试兼容性与资源占用\n- [ ] 好用则移入「开源待试」打分归档"
+   },
+   {
+    "id": "s4",
+    "title": "4. 风险与避坑",
+    "body": "- 全局快捷键与剪贴板历史涉及隐私，索引范围先定\n- 盘点帖宣称未逐一实测，stars 不等于成熟度\n\n**试用结论**：（待补）"
    }
   ]
  }
