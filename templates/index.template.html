@@ -2634,6 +2634,11 @@
       .try-cmd { position: relative; margin-top: 8px; background: #1E242B; color: #E5E7EB; border-radius: 8px; padding: 8px 58px 8px 10px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; white-space: pre-wrap; word-break: break-all; }
       .try-copy-cmd { position: absolute; right: 6px; top: 6px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.12); color: #F9FAFB; border-radius: 6px; padding: 2px 8px; font-size: 11px; cursor: pointer; }
       .try-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+      .try-badge.installed { background: var(--sage-soft); color: var(--sage); }
+      .try-badge.drop { background: rgba(185, 28, 28, .10); color: var(--brick); }
+      .try-shot { margin: 2px 0; }
+      .try-shot img { width: 100%; max-height: 240px; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); cursor: zoom-in; display: block; background: var(--bg-card-sub); }
+      .try-shot figcaption { font-size: 11.5px; color: var(--ink-3); margin-top: 4px; }
 
     </style>
 </head>
@@ -3725,7 +3730,7 @@
       const items = NERO_ITEMS.filter(x => x.catKey === "trylist")
         .sort((a, b) => Number(b.num) - Number(a.num));
       const records = loadTryRecords();
-      const counts = { "待试": 0, "试用中": 0, "已试·归档": 0 };
+      const counts = { "待试": 0, "试用中": 0, "已装在用": 0, "已踩坑放弃": 0, "已试·归档": 0 };
       items.forEach(it => { counts[tryStatusOf(it, records[it.id])] = (counts[tryStatusOf(it, records[it.id])] || 0) + 1; });
       const filter = state.tryFilter || "all";
       const shown = items.filter(it => filter === "all" || tryStatusOf(it, records[it.id]) === filter);
@@ -3733,13 +3738,13 @@
       const card = (item) => {
         const rec = records[item.id] || {};
         const status = tryStatusOf(item, rec);
-        const badgeCls = status === "已试·归档" ? "done" : (status === "试用中" ? "doing" : "todo");
+        const badgeCls = (status === "已装在用" || status === "已试·归档") ? "installed" : (status === "已踩坑放弃" ? "drop" : (status === "试用中" ? "doing" : "todo"));
         const stars = [1,2,3,4,5].map(n =>
           `<button class="try-star ${Number(rec.score || 0) >= n ? 'on' : ''}" data-try-star="${n}" data-try-id="${esc(item.id)}" type="button" title="${n} 分" aria-label="评 ${n} 分">★</button>`).join("");
         const stChip = (val) => `<button class="try-chip ${status === val ? 'on' : ''}" data-try-status="${val}" data-try-id="${esc(item.id)}" type="button">${val}</button>`;
         const vdChip = (val, cls) => `<button class="try-chip ${cls} ${rec.verdict === val ? 'on' : ''}" data-try-verdict="${val}" data-try-id="${esc(item.id)}" type="button">${val}</button>`;
         return `
-        <article class="try-card ${status === '已试·归档' ? 'archived' : ''}" data-open="${esc(item.id)}">
+        <article class="try-card ${(status === '已试·归档' || status === '已踩坑放弃') ? 'archived' : ''}" data-open="${esc(item.id)}">
           <div class="try-head">
             <div class="try-cover cover-${esc(item.coverColor || 'sage')}"><span>#${esc(item.num)}</span>${getSvg(item.iconKey)}</div>
             <div>
@@ -3748,6 +3753,7 @@
             </div>
           </div>
           <div class="try-quote">${esc(item.quote)}</div>
+          ${item.screenshot ? `<figure class="try-shot"><img src="${esc(item.screenshot)}" alt="${esc(item.title)}" loading="lazy" data-try-img />${item.screenshotCaption ? `<figcaption>${esc(item.screenshotCaption)}</figcaption>` : ""}</figure>` : ""}
           <div class="try-cols">
             <div class="try-block"><h4>① 它是做什么的</h4><p>${esc(item.who)}</p></div>
             <div class="try-block"><h4>② 解决什么痛点</h4><p>${esc(item.pain || item.quote)}</p></div>
@@ -3756,7 +3762,7 @@
           </div>
           <div class="try-panel" data-try-panel>
             <div class="try-panel-title">🧪 我的试用记录（保存在本机浏览器）</div>
-            <div class="try-row"><span class="lbl">状态</span>${stChip("待试")}${stChip("试用中")}${stChip("已试·归档")}</div>
+            <div class="try-row"><span class="lbl">状态</span>${stChip("待试")}${stChip("试用中")}${stChip("已装在用")}${stChip("已踩坑放弃")}</div>
             <div class="try-row"><span class="lbl">评分</span><span class="try-stars">${stars}</span><span class="try-saved">${rec.score ? rec.score + " / 5" : "试完点星评分"}</span></div>
             <div class="try-row"><span class="lbl">还用吗</span>${vdChip("继续用", "keep")}${vdChip("放弃", "drop")}${vdChip("待定", "")}</div>
             <textarea class="try-note" data-try-note data-try-id="${esc(item.id)}" placeholder="试用备注：效果、踩坑、值不值得留……（失焦自动保存）">${esc(rec.note || "")}</textarea>
@@ -3780,12 +3786,13 @@
             <span class="try-stat">共 <b>${items.length}</b> 个项目</span>
             <span class="try-stat">待试 <b>${counts["待试"] || 0}</b></span>
             <span class="try-stat">试用中 <b>${counts["试用中"] || 0}</b></span>
-            <span class="try-stat">已归档 <b>${counts["已试·归档"] || 0}</b></span>
+            <span class="try-stat">已装在用 <b>${counts["已装在用"] || 0}</b></span>
+            <span class="try-stat">已放弃 <b>${counts["已踩坑放弃"] || 0}</b></span>
             <button class="try-chip" id="tryCopyBtn" type="button">📋 复制试用记录（发给 oilbook-publisher-bot 同步进仓库）</button>
           </div>
         </div>
         <div class="try-filters">
-          ${chip("all", "全部")}${chip("待试", "待试")}${chip("试用中", "试用中")}${chip("已试·归档", "已试·归档")}
+          ${chip("all", "全部")}${chip("待试", "待试")}${chip("试用中", "试用中")}${chip("已装在用", "已装在用")}${chip("已踩坑放弃", "已踩坑放弃")}
         </div>
         <div class="try-grid nero-stagger">
           ${shown.length ? shown.map(card).join("") : '<p style="color:var(--ink-3);">这个状态下还没有项目。</p>'}
@@ -3814,6 +3821,14 @@
       });
       document.querySelectorAll("[data-try-link]").forEach(el => {
         el.onclick = (e) => e.stopPropagation();
+      });
+      document.querySelectorAll("[data-try-img]").forEach(img => {
+        img.onclick = (e) => {
+          e.stopPropagation();
+          const lb = document.getElementById("imgLightbox");
+          const lbImg = document.getElementById("imgLightboxEl");
+          if (lb && lbImg) { lbImg.src = img.src; lbImg.alt = img.alt || ""; lb.classList.add("open"); }
+        };
       });
       document.querySelectorAll("[data-try-cmd]").forEach(el => {
         el.onclick = (e) => {
