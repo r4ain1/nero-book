@@ -4366,8 +4366,9 @@
   "who": "想学严谨工程工作流（需求复述、reframe、复盘审核）的人；先入册收藏，审清来源再试",
   "quote": "Lauren Tan（Poteto/土豆姐）的严谨工程工作流：poteto-mode playbooks + 23 条原则，技巧曾被 Karpathy 转发（视频简介说法）。",
   "pain": "AI 编程容易需求没对齐就开干、做完没复盘，个人经验沉淀不成可复用流程。",
-  "principle": "Lauren Tan（网名 Poteto，中文区称土豆姐）的 Skills 以 pstack 形态收录在 cursor/plugins（Cursor 官方插件库，28,562 stars，仓库未标注 license）：poteto-mode playbooks、23 条原则、review 与 investigation 类 Skill。视频可见一例 /in-your-own-words：要求 AI 用自己的话复述用户目标与所要解决的问题（需求设计阶段先对齐）；章节结构为需求设计→reframe→任务实施→复盘审核。她个人仓库另有 how（架构讲解 Skill，1,294 stars）、noodle（用 Skill 编排智能体，1,171 stars）、brainmaxxing（持久记忆与 Skill 自我改进，619 stars）、verification-skill-example（379 stars）。社区已有多个 pstack 移植版（Claude Code/Codex），来源与同步状态需逐个审。",
+  "principle": "Lauren Tan（网名 Poteto，中文区称土豆姐）的 Skills 以 pstack 形态收录在 cursor/plugins（Cursor 官方插件库，28,562 stars，仓库未标注 license）：poteto-mode playbooks、23 条原则、review 与 investigation 类 Skill。视频可见一例 /in-your-own-words：要求 AI 用自己的话复述用户目标与所要解决的问题（需求设计阶段先对齐）；章节结构为需求设计→reframe→任务实施→复盘审核。她个人仓库另有 how（架构讲解 Skill，1,294 stars）、noodle（用 Skill 编排智能体，1,171 stars）、brainmaxxing（持久记忆与 Skill 自我改进，619 stars）、verification-skill-example（379 stars）。社区已有多个 pstack 移植版（Claude Code/Codex），来源与同步状态需逐个审。 2026-12-29 补充（Leaf Yeah! @leaf_sanren 转述土豆姐新项目用法）：她只用 3 个 Skill——/design-principles（固化个人决策原则，AI 在二选一分叉时按你的偏好取舍）、/project-goals（写明项目与子模块验收标准，避免 AI 凭「看起来完成」交差）、/empirical-research（新需求先对照原则与技能调研、用真实运行结果验证，不凭空编写）。主张：前期人必须 stay in the loop 把原则与目标磨具体，再用 eval 验证；教固定步骤的操作型 Skill 会随模型进化过时，个人沉淀的决策原则与验收标准可跨模型代际复用——2027 年不必囤 Skill。",
   "how": [
+   "先试她的 3 个核心 Skill：/design-principles、/project-goals、/empirical-research，前期人 stay in the loop 磨原则与验收标准",
    "先读 pstack 原文与 23 条原则，挑需求复述/reframe/复盘类 Skill 小范围试",
    "移植版只认能溯源到 cursor/plugins 上游的，审脚本后再装",
    "拿一个真实任务走完整四阶段：需求设计→reframe→实施→复盘，对比返工",
@@ -4376,7 +4377,8 @@
   "pitfall": [
    "cursor/plugins 仓库未标注 license，商用/再分发前先确认授权；社区移植版质量与同步参差",
    "视频字幕未登录不可得，完整 Skill 清单以仓库为准；Karpathy 转发为视频简介说法，未独立核实",
-   "严谨流程有开销，小任务全套走完可能过重，按任务规模裁剪"
+   "严谨流程有开销，小任务全套走完可能过重，按任务规模裁剪",
+   "3 个 Skill 的原文未在帖中给出仓库链接（引用帖未登录被截断），以 cursor/plugins 上游 pstack 为准，别用二手转述当原文"
   ],
   "deployCmd": [
    "# 先读 cursor/plugins 中的 pstack 原文与原则，再决定装哪个移植版（审脚本、确认授权）"
@@ -4395,7 +4397,7 @@
    {
     "id": "s2",
     "title": "2. 原理：核心思想",
-    "body": "- **四阶段**：需求设计→reframe→任务实施→复盘审核。\n- **需求先对齐**：如 /in-your-own-words 要求 AI 用自己的话复述目标与问题。\n- **原则驱动**：poteto-mode playbooks + 23 条原则，review/investigation 类 Skill 兜底质量。\n- **形态**：上游在 cursor/plugins，社区有 Claude Code/Codex 移植版。"
+    "body": "- **四阶段**：需求设计→reframe→任务实施→复盘审核。\n- **需求先对齐**：如 /in-your-own-words 要求 AI 用自己的话复述目标与问题。\n- **原则驱动**：poteto-mode playbooks + 23 条原则，review/investigation 类 Skill 兜底质量。\n- **形态**：上游在 cursor/plugins，社区有 Claude Code/Codex 移植版。\n\n**补充（2026-12-29，@leaf_sanren 转述）**：新项目只用 3 个 Skill——/design-principles（决策原则）、/project-goals（验收标准）、/empirical-research（实证调研）；操作型 Skill 会随模型进化过时，原则与验收标准跨代际复用。"
    },
    {
     "id": "s3",
