@@ -1674,8 +1674,9 @@
   "who": "要做产品发布片、功能演示、更新说明或科普短片，又不想开剪辑软件的人；先入册收藏，有空再试",
   "quote": "一句话简报，智能体写脚本、分镜、配乐、字幕，做成一段可编辑的电影级发布视频，连源码一起给你改——用代码拍电影。",
   "pain": "做一条像样的发布/演示视频门槛很高：脚本、分镜、动效、配乐、字幕、剪辑节奏全是手艺活，外包贵、自己剪慢；AI 生视频又不可控、改一个字要重抽，成片没法精修。",
-  "principle": "Cinetic v3 是给编程智能体的动效设计 Skill（Cinetic Studio）。给一句简报，智能体先写带时间轴的脚本并排练，再用代码绘制/动画化画面（字形排版、遮罩、八种合成特效等都有可运行示例），在本地 listening room 里匹配配乐电平、切换音轨、单独检查音效，最后做节奏审查、并排回放和导出检查。产物是成片 + 可编辑源码，改一个词、换个配色只需改代码重渲染单帧确认。默认 1920×1080@60fps。本地渲染工具链用 Python 3.10+ 与 FFmpeg（libx264/ffprobe），完整功能需装 numpy/scipy/skia-python/uharfbuzz/opencv；旧版 Cinetic 2 是 Remotion 套件，插件包两者都含。",
+  "principle": "Cinetic v3 是给编程智能体的动效设计 Skill（Cinetic Studio）。给一句简报，智能体先写带时间轴的脚本并排练，再用代码绘制/动画化画面（字形排版、遮罩、八种合成特效等都有可运行示例），在本地 listening room 里匹配配乐电平、切换音轨、单独检查音效，最后做节奏审查、并排回放和导出检查。产物是成片 + 可编辑源码，改一个词、换个配色只需改代码重渲染单帧确认。默认 1920×1080@60fps。本地渲染工具链用 Python 3.10+ 与 FFmpeg（libx264/ffprobe），完整功能需装 numpy/scipy/skia-python/uharfbuzz/opencv；旧版 Cinetic 2 是 Remotion 套件，插件包两者都含。 2026-12-30 补充（tutu @tutuMochi 推荐其约一分钟代码宣传片）：stars 已涨至 15,770（一周涨 8,000+ 为帖子说法）；演示视频完整工程已开源、设计思路写进文档，先看演示再试。安装：npx skills add Leonxlnx/cinetic --skill cinetic-studio，或 Codex/Claude Code 插件市场；本地渲染依赖 numpy/scipy/skia-python/uharfbuzz/opencv-python-headless。",
   "how": [
+   "先看开源的演示工程与设计文档，再装 Skill 复刻一小段",
    "装 Studio：npx skills add Leonxlnx/cinetic --skill cinetic-studio（或 Codex/Claude Code 插件市场整包装）",
    "备好本地渲染环境：Python 3.10+、FFmpeg（libx264 + ffprobe），按需装 numpy scipy skia-python uharfbuzz opencv-python-headless",
    "试用路径：拿一个真实小需求给一句话简报，如 20 秒功能演示，要求带配乐、音效、字幕与可编辑源码",
@@ -1716,9 +1717,9 @@
   "coverTitle": "Cinetic",
   "coverSub": "代码拍电影 · 待试",
   "tryStatus": "待试",
-  "stars": 14732,
-  "starsDate": "2026-12-28",
-  "forks": 932,
+  "stars": 15770,
+  "starsDate": "2026-12-30",
+  "forks": 1011,
   "license": "MIT",
   "language": "TypeScript",
   "deployCmd": [
