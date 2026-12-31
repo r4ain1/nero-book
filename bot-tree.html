@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nero Book · 数字公司访问门禁</title>
+  <style>
+    :root{
+      --bg:#FAF8F3;--surface:#FFFEFA;--surface-2:#F4EFE4;--border:#E6E0D3;--border-strong:#D5CCB9;--line:#D5CCB9;
+      --text:#1C1917;--text-2:#44403C;--text-3:#78716C;--accent:#D97706;--accent-soft:#FEF3C7;--accent-border:#F59E0B;
+      --danger:#C2410C;--danger-soft:#FEE2E2;--sage:#3B6E5C;--sage-soft:#E3F1EC;
+      --shadow:0 1px 2px rgba(28,25,23,.05);--sans:"Plus Jakarta Sans","PingFang SC","Microsoft YaHei",sans-serif;
+      --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace
+    }
+    html[data-theme="dark"]{
+      --bg:#171412;--surface:#211D1A;--surface-2:#2A2521;--border:#36302B;--border-strong:#4A423B;--line:#4A423B;
+      --text:#F5F1EA;--text-2:#D6CFC4;--text-3:#9C9488;--accent:#F59E0B;--accent-soft:rgba(245,158,11,.16);--accent-border:rgba(245,158,11,.5);
+      --danger:#FB923C;--danger-soft:rgba(239,68,68,.16);--sage:#6EE7B7;--sage-soft:rgba(59,110,92,.24);
+      --shadow:0 2px 8px rgba(0,0,0,.35)
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;min-height:100%;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:13px;line-height:1.45;-webkit-font-smoothing:antialiased}
+    button,input{font-family:inherit;font-size:inherit}
+
+    /* Gate View */
+    .gate-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+    .gate-card{width:min(420px,100%);background:var(--surface);border:1px solid var(--border-strong);border-radius:16px;padding:26px 24px 22px;box-shadow:0 10px 30px rgba(28,25,23,.08)}
+    .gate-badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin-bottom:10px}
+    .gate-title{margin:0 0 6px;font-size:20px;font-weight:800;letter-spacing:-.01em}
+    .gate-desc{margin:0 0 16px;font-size:12.5px;color:var(--text-3)}
+    .gate-field{position:relative;display:flex;align-items:center;margin-bottom:12px}
+    .gate-input{width:100%;height:42px;padding:0 46px 0 13px;border-radius:10px;border:1.5px solid var(--border-strong);background:var(--bg);color:var(--text);font-size:14px;outline:none}
+    .gate-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+    .gate-eye{position:absolute;right:8px;border:none;background:transparent;color:var(--text-3);cursor:pointer;padding:4px 6px;font-size:12px}
+    .gate-btn{width:100%;height:40px;border:none;border-radius:10px;background:var(--accent);color:#fff;font-size:14px;font-weight:700;cursor:pointer;transition:opacity .15s}
+    .gate-btn:disabled{opacity:.6;cursor:wait}
+    .gate-err{min-height:18px;margin-top:10px;font-size:12px;color:var(--danger);font-weight:600}
+    .gate-foot{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--text-3)}
+    .link-btn{border:none;background:transparent;color:var(--text-2);cursor:pointer;padding:0;text-decoration:underline;font-size:11.5px}
+
+    /* App View (rendered only after WebCrypto AES-GCM decrypt) */
+    .page{max-width:1420px;margin:0 auto;padding:10px 18px 42px;display:none}
+    .page.unlocked{display:block}
+    .topbar{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:8px;margin-bottom:14px}
+    .title-wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .title{margin:0;font-size:16px;font-weight:800;letter-spacing:-.01em}
+    .sync-pill{font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:999px;background:var(--sage-soft);color:var(--sage);font-weight:700}
+    .title-meta{font-size:12px;color:var(--text-3)}
+    .top-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .search-wrap{position:relative;display:flex;align-items:center}
+    .search-input{width:225px;height:32px;padding:0 30px 0 10px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);font-size:12.5px;outline:none}
+    .search-input:focus{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+    .search-clear{position:absolute;right:6px;border:none;background:var(--surface-2);color:var(--text-2);border-radius:4px;padding:1px 6px;font-size:11px;cursor:pointer;display:none}
+    .search-clear.show{display:inline-block}
+    .icon-btn{height:32px;padding:0 10px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text-2);font-size:12px;cursor:pointer;white-space:nowrap}
+    .icon-btn:hover{background:var(--surface-2);color:var(--text)}
+
+    .tree{display:flex;flex-direction:column;align-items:center;width:100%}
+    .tree-level{display:flex;justify-content:center;position:relative}
+    .stem{width:1.5px;height:14px;background:var(--line);margin:0 auto;transition:background .15s}
+    .stem.lit{background:var(--accent)}
+    .root-node{padding:7px 20px;border-radius:8px;background:var(--surface);border:1.5px solid var(--border-strong);font-weight:800;font-size:13.5px;box-shadow:var(--shadow)}
+    .root-node.lit{border-color:var(--accent)}
+    .chief-node{padding:8px 22px;border-radius:10px;background:var(--surface);border:1.5px solid var(--accent-border);box-shadow:var(--shadow);text-align:center;cursor:pointer;transition:all .15s}
+    .chief-node:hover,.chief-node.active{border-color:var(--accent);background:var(--accent-soft)}
+    .chief-name{font-size:14.5px;font-weight:800;color:var(--text)}
+    .chief-alias{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:999px;background:var(--accent-soft);color:var(--danger)}
+    .chief-sub{font-size:11.5px;color:var(--text-3);margin-top:2px}
+    .chief-model{font-family:var(--mono);font-size:10.5px;color:var(--sage);margin-top:2px;font-weight:700}
+
+    .dept-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:100%;position:relative}
+    .dept-col{position:relative;padding:16px 5px 0;display:flex;flex-direction:column;min-width:0}
+    .dept-col::before{content:"";position:absolute;top:0;left:50%;width:1.5px;height:16px;background:var(--line);transform:translateX(-50%)}
+    .dept-col::after{content:"";position:absolute;top:0;left:0;right:0;height:1.5px;background:var(--line)}
+    .dept-col:first-child::after{left:50%}
+    .dept-col:last-child::after{right:50%}
+    .dept-col.lit::before{background:var(--accent)}
+    .dept-head{display:flex;align-items:center;justify-content:center;gap:5px;padding:6px 8px;border-radius:7px;background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--dept-color,var(--accent));font-size:12.5px;font-weight:700;box-shadow:var(--shadow);white-space:nowrap}
+    .dept-cnt{font-size:11px;font-weight:600;color:var(--text-3)}
+    .leaf-list{position:relative;padding:9px 0 0 16px;display:flex;flex-direction:column;gap:6px}
+    .leaf-item{position:relative}
+    .leaf-item::before{content:"";position:absolute;left:-10px;top:-9px;bottom:-6px;width:1.5px;background:var(--line)}
+    .leaf-item:last-child::before{bottom:50%}
+    .leaf-item::after{content:"";position:absolute;left:-10px;top:50%;width:10px;height:1.5px;background:var(--line)}
+    .leaf-card{width:100%;text-align:left;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;box-shadow:var(--shadow);transition:border-color .12s,background .12s,opacity .15s,transform .1s;display:block}
+    .leaf-card:hover{border-color:var(--accent);background:var(--accent-soft);transform:translateX(1px)}
+    .leaf-card.active{border:1.5px solid var(--accent);background:var(--accent-soft);box-shadow:0 0 0 2px var(--accent-soft)}
+    .node-dim{opacity:.25}
+    .node-match{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+    .leaf-line1{display:flex;align-items:center;justify-content:space-between;gap:5px}
+    .leaf-name{font-size:13px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .leaf-tag{font-size:10px;font-weight:700;padding:0 5px;border-radius:4px;background:var(--surface-2);color:var(--text-3);border:1px solid var(--border);flex-shrink:0}
+    .leaf-tag.sens{background:var(--danger-soft);color:var(--danger);border-color:transparent}
+    .leaf-tag.seq{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+    .leaf-line2{font-size:11.5px;color:var(--text-2);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .leaf-model{font-family:var(--mono);font-size:10px;color:var(--text-3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+    .aux-wrap{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+    .aux-toggles{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .aux-btn{border:1px solid var(--border-strong);background:var(--surface);color:var(--text-2);padding:5px 11px;border-radius:7px;font-size:12px;font-weight:600;cursor:pointer}
+    .aux-btn:hover,.aux-btn.open{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+    .aux-panel{display:none;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 14px;box-shadow:var(--shadow)}
+    .aux-panel.open{display:block}
+    .pb-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
+    .pb-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px}
+    .pb-label{font-weight:700;min-width:64px}
+    .pb-chip{padding:2px 7px;border-radius:5px;border:1px solid var(--border);background:var(--surface-2);color:var(--text-2);cursor:pointer;font-size:11.5px}
+    .pb-chip:hover{border-color:var(--accent);color:var(--accent)}
+    .magic-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+    .magic-chip{padding:4px 9px;border-radius:6px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font-size:12px;cursor:pointer}
+    .magic-chip:hover{border-color:var(--accent);color:var(--accent)}
+
+    .drawer-backdrop{position:fixed;inset:0;z-index:80;background:rgba(28,25,23,.42);display:none;justify-content:flex-end}
+    .drawer-backdrop.open{display:flex}
+    .drawer{width:min(480px,94vw);height:100%;background:var(--surface);border-left:1px solid var(--border-strong);box-shadow:-8px 0 28px rgba(0,0,0,.18);display:flex;flex-direction:column;overflow:hidden}
+    .drawer-head{padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:12px;background:var(--surface-2)}
+    .drawer-title{font-size:17px;font-weight:800;margin:0}
+    .drawer-sub{font-size:12px;color:var(--text-3);margin-top:2px;font-family:var(--mono)}
+    .drawer-close{border:1px solid var(--border-strong);background:var(--surface);color:var(--text-2);border-radius:7px;padding:4px 10px;cursor:pointer;font-weight:700}
+    .drawer-body{padding:16px 18px 24px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:14px}
+    .meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .meta-box{background:var(--surface-2);border:1px solid var(--border);border-radius:9px;padding:9px 11px}
+    .meta-k{font-size:11px;color:var(--text-3);font-weight:700}
+    .meta-v{font-size:12.5px;font-weight:750;margin-top:2px;word-break:break-word;font-family:var(--mono)}
+    .jd-sec h4{margin:0 0 6px;font-size:12.5px;color:var(--accent);font-weight:800}
+    .jd-sec p{margin:0;font-size:13px;color:var(--text-2)}
+    .jd-sec ul{margin:0;padding-left:18px;font-size:12.5px;color:var(--text-2)}
+    .jd-sec li{margin-bottom:4px}
+    .redline-box{background:var(--danger-soft);border:1px solid rgba(194,65,12,.25);border-radius:9px;padding:10px 12px}
+    .redline-box h4{margin:0 0 5px;font-size:12.5px;color:var(--danger);font-weight:800}
+    .redline-box ul{margin:0;padding-left:18px;font-size:12.5px;color:var(--text)}
+    .drawer-foot{padding:12px 18px;border-top:1px solid var(--border);display:flex;gap:8px;flex-wrap:wrap;background:var(--surface-2)}
+    .btn{height:32px;padding:0 13px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);font-size:12.5px;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+    .toast{position:fixed;top:60px;right:18px;z-index:120;background:var(--text);color:var(--surface);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:600;opacity:0;transform:translateY(-4px);transition:opacity .15s,transform .15s;pointer-events:none}
+    .toast.show{opacity:1;transform:translateY(0)}
+
+    @media (max-width:920px){
+      .tree{align-items:stretch}
+      .tree-level{justify-content:flex-start}
+      .stem{margin:0 0 0 8px;height:12px}
+      .dept-row{grid-template-columns:minmax(0,1fr);padding-left:18px;gap:10px}
+      .dept-col{padding:0}
+      .dept-col::before{left:-10px;top:-12px;bottom:-10px;height:auto;transform:none}
+      .dept-col:last-child::before{bottom:auto;height:28px}
+      .dept-col::after{left:-10px;right:auto;top:15px;width:10px}
+      .dept-col:first-child::after{left:-10px}
+      .dept-col:last-child::after{right:auto}
+      .dept-head{justify-content:space-between}
+      .pb-list,.meta-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <section class="gate-wrap" id="gateWrap">
+    <form class="gate-card" id="gateForm" autocomplete="off">
+      <div class="gate-badge">🔒 AES-256-GCM 本地内存解密门禁</div>
+      <h1 class="gate-title">请输入访问口令</h1>
+      <p class="gate-desc">本页全部数据均以高强度密文托管，未验证口令前不加载或暴露任何信息。</p>
+      <div class="gate-field">
+        <input id="gateInput" class="gate-input" type="password" placeholder="输入访问口令..." autocomplete="current-password" required />
+        <button id="gateEye" class="gate-eye" type="button" aria-label="切换明文显示">显示</button>
+      </div>
+      <button id="gateBtn" class="gate-btn" type="submit">验证并解密进入</button>
+      <div id="gateErr" class="gate-err" role="alert"></div>
+      <div class="gate-foot">
+        <span>Nero Book Private Board</span>
+        <button id="gateThemeBtn" class="link-btn" type="button">切换深浅主题</button>
+      </div>
+    </form>
+  </section>
+
+  <div class="page" id="appPage">
+    <header class="topbar">
+      <div class="title-wrap">
+        <h1 class="title" id="appTitle">组织架构与实时模型看板</h1>
+        <span class="sync-pill" id="syncPill">最近同步：--</span>
+        <span class="title-meta" id="titleMeta"></span>
+      </div>
+      <div class="top-tools">
+        <div class="search-wrap">
+          <input id="searchInput" class="search-input" type="text" placeholder="搜昵称 / 别名 / 模型 / 职责..." autocomplete="off" />
+          <button id="searchClear" class="search-clear" type="button">✕</button>
+        </div>
+        <button id="themeBtn" class="icon-btn" type="button">深色</button>
+        <button id="lockBtn" class="icon-btn" type="button">🔒 锁定退出</button>
+      </div>
+    </header>
+
+    <main class="tree">
+      <div class="tree-level"><div id="rootNode" class="root-node"></div></div>
+      <div class="stem" id="stemRoot"></div>
+      <div class="tree-level">
+        <button type="button" id="chiefNode" class="chief-node">
+          <div class="chief-name" id="chiefTitle"></div>
+          <div class="chief-sub" id="chiefSub"></div>
+          <div class="chief-model" id="chiefModel"></div>
+        </button>
+      </div>
+      <div class="stem" id="stemChief"></div>
+      <div class="dept-row" id="deptRow"></div>
+    </main>
+
+    <section class="aux-wrap">
+      <div class="aux-toggles">
+        <button id="togglePlaybook" class="aux-btn" type="button">▸ 串联剧本 (4)</button>
+        <button id="toggleMagic" class="aux-btn" type="button">▸ 跨机备用 (12)</button>
+      </div>
+      <div id="panelPlaybook" class="aux-panel"><div class="pb-list" id="pbList"></div></div>
+      <div id="panelMagic" class="aux-panel">
+        <div style="font-size:12px;color:var(--text-2);">跨机备用（<code>--on magic</code>）：点击复制跨机路由前缀</div>
+        <div class="magic-tags" id="magicTags"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-head">
+        <div>
+          <h2 class="drawer-title" id="drawerTitle">--</h2>
+          <div class="drawer-sub" id="drawerSub">--</div>
+        </div>
+        <button class="drawer-close" id="drawerClose" type="button">✕</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-foot" id="drawerFoot"></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      let BOT_DATA = null;
+      let selectedName = null;
+      let searchQuery = "";
+      let toastTimer = null;
+
+      function esc(s) {
+        return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function b64ToBytes(b64) {
+        const bin = atob(b64);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return bytes;
+      }
+      async function decryptPayload(passphrase, pkg) {
+        if (!window.crypto || !window.crypto.subtle) {
+          throw new Error("NO_WEBCRYPTO");
+        }
+        const enc = new TextEncoder();
+        const keyMaterial = await window.crypto.subtle.importKey(
+          "raw",
+          enc.encode(passphrase),
+          "PBKDF2",
+          false,
+          ["deriveKey"]
+        );
+        const aesKey = await window.crypto.subtle.deriveKey(
+          {
+            name: "PBKDF2",
+            salt: b64ToBytes(pkg.salt),
+            iterations: Number(pkg.iterations || 600000),
+            hash: "SHA-256"
+          },
+          keyMaterial,
+          { name: "AES-GCM", length: 256 },
+          false,
+          ["decrypt"]
+        );
+        const plainBuf = await window.crypto.subtle.decrypt(
+          { name: "AES-GCM", iv: b64ToBytes(pkg.iv) },
+          aesKey,
+          b64ToBytes(pkg.ciphertext)
+        );
+        return JSON.parse(new TextDecoder().decode(plainBuf));
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+      }
+      function copyText(text, label) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(() => showToast("已复制 " + label)).catch(() => fallbackCopy(text, label));
+        } else {
+          fallbackCopy(text, label);
+        }
+      }
+      function fallbackCopy(text, label) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("已复制 " + label); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      function getAllBots() {
+        const arr = [BOT_DATA.chief];
+        BOT_DATA.depts.forEach(d => d.bots.forEach(b => arr.push(b)));
+        return arr;
+      }
+      function matchesQuery(b, q) {
+        if (!q) return false;
+        const hay = [
+          b.name, b.alias, (b.extraAliases || []).join(" "),
+          b.deptFull, b.duty, b.keywords, b.modelDisplay,
+          (b.jd && b.jd.mission) || ""
+        ].join(" ").toLowerCase();
+        return q.trim().toLowerCase().split(/\s+/).every(t => hay.includes(t));
+      }
+
+      function renderTree() {
+        if (!BOT_DATA) return;
+        document.getElementById("rootNode").textContent = BOT_DATA.root;
+        document.getElementById("chiefTitle").innerHTML = `${esc(BOT_DATA.chief.name)} <span class="chief-alias">CEO指派 BOT</span>`;
+        document.getElementById("chiefSub").textContent = "一句话入口 · 拆需求 / 精准派单 / 盯进度";
+        document.getElementById("chiefModel").textContent = BOT_DATA.chief.modelDisplay;
+        document.getElementById("syncPill").textContent = "最近同步：" + BOT_DATA.syncedAt;
+        document.getElementById("titleMeta").textContent = `${BOT_DATA.localBotCount} 本机岗 · ${BOT_DATA.deptCount} 大部门 · ${BOT_DATA.magicBotCount} 跨机备用`;
+
+        const q = searchQuery.trim();
+        const row = document.getElementById("deptRow");
+        let anyMatch = false;
+
+        row.innerHTML = BOT_DATA.depts.map(dept => {
+          const deptSel = selectedName && dept.bots.some(b => b.name === selectedName);
+          const deptMatch = q && dept.bots.some(b => matchesQuery(b, q));
+          if (deptMatch) anyMatch = true;
+          const leaves = dept.bots.map(b => {
+            const matched = q ? matchesQuery(b, q) : false;
+            const active = selectedName === b.name;
+            const cls = "leaf-card" + (active ? " active" : "") + (matched ? " node-match" : "") + (q && !matched ? " node-dim" : "");
+            const tagHtml = b.tag ? `<span class="leaf-tag ${esc(b.tagType)}">${esc(b.tag)}</span>` : "";
+            return `<div class="leaf-item"><button type="button" class="${cls}" data-bot="${esc(b.name)}">
+              <div class="leaf-line1"><span class="leaf-name">${esc(b.name)}</span>${tagHtml}</div>
+              <div class="leaf-line2">${esc(b.duty)}</div>
+              <div class="leaf-model">${esc(b.modelDisplay)}</div>
+            </button></div>`;
+          }).join("");
+          return `<div class="dept-col${deptSel || deptMatch ? " lit" : ""}" style="--dept-color:${esc(dept.color)}">
+            <div class="dept-head"><span>${esc(dept.name)}</span><span class="dept-cnt">${dept.bots.length}</span></div>
+            <div class="leaf-list">${leaves}</div>
+          </div>`;
+        }).join("");
+
+        const chiefEl = document.getElementById("chiefNode");
+        const chiefMatched = q ? matchesQuery(BOT_DATA.chief, q) : false;
+        chiefEl.classList.toggle("active", selectedName === BOT_DATA.chief.name);
+        chiefEl.classList.toggle("node-match", chiefMatched);
+        chiefEl.classList.toggle("node-dim", !!(q && !chiefMatched && !anyMatch));
+        const lit = !!selectedName || anyMatch || chiefMatched;
+        document.getElementById("rootNode").classList.toggle("lit", lit);
+        document.getElementById("stemRoot").classList.toggle("lit", lit);
+        document.getElementById("stemChief").classList.toggle("lit", lit);
+      }
+
+      function openBotDrawer(name) {
+        if (!BOT_DATA) return;
+        const b = getAllBots().find(x => x.name === name);
+        if (!b) return;
+        selectedName = name;
+        renderTree();
+
+        const aliases = [b.alias, ...(b.extraAliases || [])].filter(Boolean).join(" / ");
+        document.getElementById("drawerTitle").textContent = b.name + (b.extraAliases && b.extraAliases.includes("CEO指派 BOT") ? "（CEO指派 BOT）" : "");
+        document.getElementById("drawerSub").textContent = `bot:${b.name} · 别名 ${aliases}`;
+
+        const jd = b.jd || {};
+        const conn = (b.connectors && b.connectors.length) ? b.connectors.join("、") : "仅本机受控工作区";
+        document.getElementById("drawerBody").innerHTML = `
+          <div class="meta-grid">
+            <div class="meta-box"><div class="meta-k">当前引擎与模型（${esc(b.modelSource)}）</div><div class="meta-v">${esc(b.modelDisplay)}</div></div>
+            <div class="meta-box"><div class="meta-k">最近同步时间</div><div class="meta-v">${esc(BOT_DATA.syncedAt)}</div></div>
+            <div class="meta-box"><div class="meta-k">所属部门</div><div class="meta-v">${esc(b.deptFull || "-")}</div></div>
+            <div class="meta-box"><div class="meta-k">外部连接器</div><div class="meta-v">${esc(conn)}</div></div>
+          </div>
+          <div class="jd-sec">
+            <h4>岗位使命与触发词</h4>
+            <p>${esc(jd.mission || b.duty)}</p>
+            <p style="margin-top:6px;font-size:12px;color:var(--text-3);">典型触发词：${esc(b.keywords || "-")}</p>
+          </div>
+          <div class="jd-sec">
+            <h4>核心职责（JD 精炼）</h4>
+            <ul>${(jd.duties || []).map(d => `<li>${esc(d)}</li>`).join("")}</ul>
+          </div>
+          <div class="redline-box">
+            <h4>岗位红线（严禁越权）</h4>
+            <ul>${(jd.redlines || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+          </div>
+          <div class="jd-sec">
+            <h4>协作上下游</h4>
+            <ul>${(jd.collab || []).map(c => `<li>${esc(c)}</li>`).join("")}</ul>
+          </div>
+        `;
+        document.getElementById("drawerFoot").innerHTML = `
+          <button class="btn btn-primary" type="button" id="copyNickBtn">📋 一键复制 bot:${esc(b.name)}</button>
+          <button class="btn" type="button" id="copyCmdBtn">复制派单命令</button>
+        `;
+        document.getElementById("copyNickBtn").onclick = () => copyText("bot:" + b.name, "bot:" + b.name);
+        document.getElementById("copyCmdBtn").onclick = () => copyText(`orca orchestration send --to 'bot:${b.name}' --type handoff --subject '<任务主题>' --body '<背景与验收标准>'`, "派单命令");
+        document.getElementById("drawerBackdrop").classList.add("open");
+      }
+
+      function renderAux() {
+        document.getElementById("pbList").innerHTML = BOT_DATA.playbooks.map(pb => {
+          const chain = pb.steps.map(s => `<button type="button" class="pb-chip" data-jump="${esc(s)}">${esc(s)}</button>`).join('<span style="color:var(--text-3);">→</span>');
+          return `<div class="pb-row"><span class="pb-label">${esc(pb.label)}：</span>${chain}</div>`;
+        }).join("");
+        document.getElementById("magicTags").innerHTML = BOT_DATA.magicBots.map(m =>
+          `<button type="button" class="magic-chip" data-magic="${esc(m.name)}" title="${esc(m.duty)} | ${esc(m.redline)}">${esc(m.label)} · ${esc(m.duty)}</button>`
+        ).join("");
+      }
+
+      function lockApp() {
+        BOT_DATA = null;
+        selectedName = null;
+        searchQuery = "";
+        ["deptRow", "pbList", "magicTags", "drawerBody", "chiefTitle", "chiefSub", "chiefModel", "rootNode", "titleMeta"].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.innerHTML = "";
+        });
+        document.getElementById("syncPill").textContent = "最近同步：--";
+        document.getElementById("drawerTitle").textContent = "--";
+        document.getElementById("drawerSub").textContent = "--";
+        document.getElementById("drawerFoot").innerHTML = "";
+        document.getElementById("drawerBackdrop").classList.remove("open");
+        document.getElementById("appPage").classList.remove("unlocked");
+        document.getElementById("gateWrap").style.display = "flex";
+        document.getElementById("gateInput").value = "";
+        document.getElementById("gateErr").textContent = "";
+        document.title = "Nero Book · 数字公司访问门禁";
+      }
+
+      function toggleTheme() {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("nero_tree_theme", next);
+        document.getElementById("themeBtn").textContent = next === "dark" ? "浅色" : "深色";
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const saved = localStorage.getItem("nero_tree_theme");
+        if (saved === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          document.getElementById("themeBtn").textContent = "浅色";
+        }
+        document.getElementById("gateThemeBtn").addEventListener("click", toggleTheme);
+        document.getElementById("themeBtn").addEventListener("click", toggleTheme);
+        document.getElementById("lockBtn").addEventListener("click", lockApp);
+
+        const gateInput = document.getElementById("gateInput");
+        const gateEye = document.getElementById("gateEye");
+        gateEye.addEventListener("click", () => {
+          const isPwd = gateInput.type === "password";
+          gateInput.type = isPwd ? "text" : "password";
+          gateEye.textContent = isPwd ? "隐藏" : "显示";
+        });
+
+        document.getElementById("gateForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const pwd = gateInput.value;
+          const btn = document.getElementById("gateBtn");
+          const errEl = document.getElementById("gateErr");
+          if (!pwd) { errEl.textContent = "请输入访问口令。"; return; }
+          btn.disabled = true;
+          errEl.textContent = "";
+          try {
+            const resp = await fetch("./data/bot-tree-payload.enc.json?v=" + Date.now(), { cache: "no-store" });
+            if (!resp.ok) throw new Error("FETCH_ERR");
+            const pkg = await resp.json();
+            BOT_DATA = await decryptPayload(pwd, pkg);
+            gateInput.value = "";
+            document.getElementById("gateWrap").style.display = "none";
+            document.getElementById("appPage").classList.add("unlocked");
+            document.title = "数字公司 · BOT 找人树状图";
+            renderTree();
+            renderAux();
+          } catch (err) {
+            errEl.textContent = (err && err.message === "NO_WEBCRYPTO")
+              ? "当前浏览器不支持 WebCrypto 安全解密（需 HTTPS 或 localhost）。"
+              : "口令不正确或数据校验未通过，请重新输入。";
+          } finally {
+            btn.disabled = false;
+          }
+        });
+
+        const searchInput = document.getElementById("searchInput");
+        const clearBtn = document.getElementById("searchClear");
+        searchInput.addEventListener("input", () => {
+          searchQuery = searchInput.value;
+          clearBtn.classList.toggle("show", !!searchQuery);
+          renderTree();
+        });
+        clearBtn.addEventListener("click", () => {
+          searchInput.value = "";
+          searchQuery = "";
+          clearBtn.classList.remove("show");
+          renderTree();
+        });
+
+        document.getElementById("chiefNode").addEventListener("click", () => {
+          if (BOT_DATA) openBotDrawer(BOT_DATA.chief.name);
+        });
+        document.getElementById("deptRow").addEventListener("click", e => {
+          const card = e.target.closest("[data-bot]");
+          if (card) openBotDrawer(card.getAttribute("data-bot"));
+        });
+        document.getElementById("pbList").addEventListener("click", e => {
+          const chip = e.target.closest("[data-jump]");
+          if (chip) openBotDrawer(chip.getAttribute("data-jump"));
+        });
+        document.getElementById("magicTags").addEventListener("click", e => {
+          const chip = e.target.closest("[data-magic]");
+          if (chip) copyText(`--on magic --to 'bot:${chip.getAttribute("data-magic")}'`, "Magic 跨机路由");
+        });
+
+        [["togglePlaybook", "panelPlaybook", "串联剧本 (4)"], ["toggleMagic", "panelMagic", "跨机备用 (12)"]].forEach(([bId, pId, lbl]) => {
+          const b = document.getElementById(bId), p = document.getElementById(pId);
+          b.addEventListener("click", () => {
+            const open = p.classList.toggle("open");
+            b.classList.toggle("open", open);
+            b.textContent = (open ? "▾ " : "▸ ") + lbl;
+          });
+        });
+
+        const bd = document.getElementById("drawerBackdrop");
+        document.getElementById("drawerClose").addEventListener("click", () => bd.classList.remove("open"));
+        bd.addEventListener("click", e => { if (e.target === bd) bd.classList.remove("open"); });
+      });
+    })();
+  </script>
+</body>
+</html>
