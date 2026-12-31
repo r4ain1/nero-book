@@ -547,7 +547,8 @@
     .nav-center {
       display: flex;
       align-items: center;
-      gap: 4px;
+      gap: 2px;
+      min-width: 0;
       overflow-x: auto;
       scrollbar-width: none;
     }
@@ -626,8 +627,58 @@
       color: var(--ink-1);
       box-shadow: 0 1px 2px rgba(0,0,0,0.06);
     }
-    @media (max-width: 1100px) {
+    @media (max-width: 1580px) {
       .density-group { display: none; }
+    }
+    @media (max-width: 1440px) {
+      .nav-inner { gap: 8px; }
+      .nav-tab { padding: 6px 8px; font-size: 13px; }
+      .nav-right { gap: 6px; }
+    }
+    @media (max-width: 1260px) {
+      .kbd-hint { display: none; }
+    }
+    .bot-nav-btn {
+      background: #FEF3C7;
+      border-color: #D97706;
+      color: #92400E;
+      font-weight: 700;
+    }
+    .bot-nav-btn:hover {
+      background: #FDE68A;
+      border-color: #B45309;
+      color: #78350F;
+    }
+    .bot-hero-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      background: #FEF3C7;
+      border: 1.5px solid #D97706;
+      color: #92400E;
+      transition: all 0.15s ease;
+    }
+    .bot-hero-btn:hover {
+      background: #FDE68A;
+      border-color: #B45309;
+      color: #78350F;
+    }
+    html[data-theme="dark"] .bot-nav-btn,
+    html[data-theme="dark"] .bot-hero-btn {
+      background: rgba(245, 158, 11, 0.18);
+      border-color: rgba(245, 158, 11, 0.65);
+      color: #FCD34D;
+    }
+    html[data-theme="dark"] .bot-nav-btn:hover,
+    html[data-theme="dark"] .bot-hero-btn:hover {
+      background: rgba(245, 158, 11, 0.28);
+      border-color: #FBBF24;
+      color: #FEF3C7;
     }
 
     .icon-btn {
@@ -2695,7 +2746,7 @@
           <span id="bmCount">0</span>
         </button>
         <a class="icon-btn nero-btn nero-press" href="https://github.com/r4ain1/nero-book" target="_blank" rel="noopener" title="前往 GitHub 给 r4ain1/nero-book 点个 Star 支持维护更新" style="text-decoration:none;">⭐<span class="m-hide"> Star</span></a>
-        <a class="icon-btn nero-btn nero-press" id="botTreeEntryBtn" href="./bot-tree.html" title="查看数字公司 BOT 组织架构与实时模型（公开脱敏版）" style="text-decoration:none;">🧭 <span class="bot-entry-full">数字公司 </span>BOT</a>
+        <a class="icon-btn bot-nav-btn nero-btn nero-press" id="botTreeEntryBtn" href="./bot-tree.html" title="查看数字公司 BOT 组织架构与实时模型（公开脱敏版）" style="text-decoration:none;">🧭 <span class="bot-entry-full">数字公司 </span>BOT</a>
         <button class="icon-btn nero-btn nero-press" id="themeToggleBtn" type="button" title="切换深浅色">◐</button>
         <button class="cta-btn nero-btn nero-press" id="quickStartBtn" type="button">✦ 快速开始</button>
       </div>
@@ -3125,6 +3176,7 @@
             <button class="cta-btn nero-btn nero-press" type="button" data-goto="timeline">🔥 最新上线：Orca 蜂群/第二大脑/PPT 等 6 篇 →</button>
             <button class="icon-btn nero-btn nero-press" type="button" data-goto="cards">浏览速览卡片</button>
             <button class="icon-btn nero-btn nero-press" type="button" data-goto="shelf">打开 3D 书架</button>
+            <a class="bot-hero-btn nero-btn nero-press" id="botTreeHeroBtn" href="./bot-tree.html" title="查看数字公司 BOT 组织架构与实时模型（公开脱敏版）">🧭 数字公司 BOT 树状图 →</a>
           </div>
         </section>
 
