@@ -164,7 +164,7 @@
       <button id="gateBtn" class="gate-btn" type="submit">验证并解密进入</button>
       <div id="gateErr" class="gate-err" role="alert"></div>
       <div class="gate-foot">
-        <span>Nero Book Private Board</span>
+        <a class="link-btn" href="./" style="text-decoration:none;">← 返回 Nero Book</a>
         <button id="gateThemeBtn" class="link-btn" type="button">切换深浅主题</button>
       </div>
     </form>
@@ -183,6 +183,7 @@
           <button id="searchClear" class="search-clear" type="button">✕</button>
         </div>
         <button id="themeBtn" class="icon-btn" type="button">深色</button>
+        <a class="icon-btn" href="./" style="text-decoration:none;">← 主页</a>
         <button id="lockBtn" class="icon-btn" type="button">🔒 锁定退出</button>
       </div>
     </header>
@@ -489,7 +490,7 @@
           } catch (err) {
             errEl.textContent = (err && err.message === "NO_WEBCRYPTO")
               ? "当前浏览器不支持 WebCrypto 安全解密（需 HTTPS 或 localhost）。"
-              : "口令不正确或数据校验未通过，请重新输入。";
+              : "口令不正确或数据校验未通过，请检查大小写与半角输入后重试。";
           } finally {
             btn.disabled = false;
           }
