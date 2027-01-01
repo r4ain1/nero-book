@@ -4682,5 +4682,69 @@
     "body": "- 数字全是官方自测\n- 快不等于复杂任务强\n- GPU 成本真实，仓库很新\n- 最高权限，只在隔离环境试\n- 定位：**实时性优先的 computer use 候选**\n\n**试用结论**：（待补）"
    }
   ]
+ },
+ {
+  "category": "05 开源项目待试册",
+  "catKey": "trylist",
+  "badge": "待试",
+  "isNew": true,
+  "date": "2027-01-02",
+  "tryStatus": "待试",
+  "starsDate": "2027-01-02",
+  "originAuthor": "Ian（@ianneo_ai）",
+  "originUrl": "https://x.com/ianneo_ai/status/2138917374481039637",
+  "id": "05-unslop-dashboard",
+  "num": "82",
+  "title": "Unslop Dashboard：去 AI 味仪表盘设计 Skill（待试）",
+  "stars": 835,
+  "forks": 46,
+  "license": "MIT",
+  "score": 0,
+  "who": "用 AI 生成仪表盘/管理后台、受不了一眼 AI 味的人；先入册收藏，拿一个真实后台页试",
+  "quote": "把 vibecoded 仪表盘改造成像专业设计过的界面——作者先在 Figma 做 Fintrack，再把规则沉淀成 Claude Skill。",
+  "pain": "AI 随手生成的仪表盘一眼假：间距乱、颜色滥、图标杂、字体没层级，改起来全是手工活。",
+  "principle": "Yasir Noori 的 Claude Skill（MIT，入册时 835 stars，2026-12-31 建仓）：把他在 Figma 设计 Fintrack 仪表盘的规则沉淀成 Skill，按顺序逐层修正——空间（统一间距尺度、每卡一主题）、颜色（白表面、细线、一个蓝色按钮、颜色只表含义）、图标（统一图标集与描边）、字体（大数字、弱化标签）、图表细节（真实数据画小图）；先列内容清单、最后核对，保证名称/数字/日期不变。适用仪表盘/后台/看板，不适合营销页；有品牌色则保留替代默认蓝；字体 Geist+Inter，图标免费 Hugeicons。安装：clone 后把内层文件夹复制到 ~/.claude/skills/（Claude app 则 zip 上传）。原帖「170 万浏览」为转述，未核验。",
+  "how": [
+   "审一遍 Skill 文件（纯规则文本还是带脚本），再装到 ~/.claude/skills/",
+   "拿一个自己 AI 生成的后台页，说 Unslop this dashboard，对比前后",
+   "核对数据是否被改动：名称、数字、日期逐项对",
+   "与 #29 Lucian（组件库）、#37 apple-design（交互规则）对比定位：这个专治仪表盘视觉层"
+  ],
+  "pitfall": [
+   "仓库刚建 2 天，规则来自作者一个 Figma 作品的品味，是否通用要实测",
+   "只适合产品界面，营销页别用；默认蓝/Geist 字体可能与现有品牌冲突，先确认可替换",
+   "改版必须核对数据不变，Skill 声称会核对但仍要人工抽查数字"
+  ],
+  "deployCmd": [
+   "git clone https://github.com/yasirnoori/unslop-dashboard.git",
+   "cp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/"
+  ],
+  "coverColor": "teal",
+  "iconKey": "layout",
+  "sourceUrl": "https://github.com/yasirnoori/unslop-dashboard",
+  "coverTitle": "Unslop Dashboard",
+  "coverSub": "去 AI 味仪表盘 · 待试",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入册：它是什么",
+    "body": "**分类**：05 开源项目待试册 · Skill  \n**状态**：待试（2027-01-02 入册，尚未实测）\n\n[yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard)（MIT，入册时 835 stars）：把 AI 生成的仪表盘改造成专业设计感的 Claude Skill。来源：Ian @ianneo_ai 2027-01-01 转述。"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理：逐层修正",
+    "body": "- **空间**：统一间距尺度、每卡一主题。\n- **颜色**：白表面、细线、一个蓝按钮、颜色只表含义。\n- **图标/字体**：统一图标集描边；大数字弱标签。\n- **图表**：真实数据小图；先列清单后核对，数据不变。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试：试用清单",
+    "body": "- [ ] 审 Skill 文件再安装\n- [ ] 真实后台页前后对比\n- [ ] 逐项核对数据未被改动\n- [ ] 与 #29/#37 对比后回填结论"
+   },
+   {
+    "id": "s4",
+    "title": "4. 避坑与定位",
+    "body": "- 仓库很新，品味来自单一作品\n- 只适合产品界面不适合营销页\n- 数据核对不能省\n- 定位：**仪表盘视觉层去 AI 味**，与组件库/交互规则互补\n\n**试用结论**：（待补）"
+   }
+  ]
  }
 ]
