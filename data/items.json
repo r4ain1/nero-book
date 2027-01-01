@@ -1535,7 +1535,9 @@
   "deployCmd": [
    "git clone https://github.com/wzdnzd/aggregator.git && cd aggregator",
    "pip install -r requirements.txt && python subscribe/collect.py"
-  ]
+  ],
+  "originAuthor": "搬砖灿 @ggboy16888（X）",
+  "originUrl": "https://x.com/ggboy16888/status/2135729640039686250"
  },
  {
   "id": "05-lucian-uxui",
@@ -1597,7 +1599,8 @@
   "language": "JavaScript",
   "deployCmd": [
    "npx skills add Seokwoooo/lucian-uxui"
-  ]
+  ],
+  "originAuthor": "胖胖胖胖虎阿（B站截图，无 BV 号，未编造链接）"
  },
  {
   "id": "05-gemini-demolab",
@@ -1660,7 +1663,9 @@
   "deployCmd": [
    "npx skills add google-gemini/demolab --skill deep-research",
    "npx skills add google-gemini/demolab --skill research-visuals"
-  ]
+  ],
+  "originAuthor": "Philipp Schmid @_philschmid（X）",
+  "originUrl": "https://x.com/_philschmid/status/2135721025132519514"
  },
  {
   "id": "05-cinetic",
@@ -1724,7 +1729,9 @@
   "language": "TypeScript",
   "deployCmd": [
    "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
-  ]
+  ],
+  "originAuthor": "tutu @tutuMochi（X，后续推荐帖；最初为用户转述榜单简报）",
+  "originUrl": "https://x.com/tutuMochi/status/2137814626670653685"
  },
  {
   "id": "04-orca-video-workflow",
@@ -2100,7 +2107,9 @@
   "language": "Markdown",
   "deployCmd": [
    "npx skills add emilkowalski/skills"
-  ]
+  ],
+  "originAuthor": "阿飞AI漫游（微信公众号）",
+  "originUrl": "https://mp.weixin.qq.com/s/hz8_8YQUsceIGAr7MZfaRg"
  },
  {
   "id": "05-brimdeck",
@@ -4744,6 +4753,68 @@
     "id": "s4",
     "title": "4. 避坑与定位",
     "body": "- 仓库很新，品味来自单一作品\n- 只适合产品界面不适合营销页\n- 数据核对不能省\n- 定位：**仪表盘视觉层去 AI 味**，与组件库/交互规则互补\n\n**试用结论**：（待补）"
+   }
+  ]
+ },
+ {
+  "category": "05 开源项目待试册",
+  "catKey": "trylist",
+  "badge": "待试",
+  "isNew": true,
+  "date": "2027-01-02",
+  "tryStatus": "待试",
+  "starsDate": "2027-01-02",
+  "originAuthor": "Jason Zheng（@jasonamFzb24）",
+  "originUrl": "https://x.com/jasonamFzb24/status/2138974706695090425",
+  "id": "05-local-memory-hub",
+  "num": "83",
+  "title": "纯本地个人 AI 记忆中枢蓝图：11 年数据进单文件 SQLite（工作流，待试）",
+  "license": "不适用（蓝图/自实现）",
+  "score": 0,
+  "who": "想把微信/照片/文档喂给 AI 又不愿上云的人；先入册收藏，拿一小批脱敏数据验证检索再扩",
+  "quote": "248 万条微信、1 万张照片、2,389 个音视频进一台 Mac 的单文件 SQLite，MCP 接 Claude Code/Codex，声称 100% 离线零上传。",
+  "pain": "个人数据散在微信、相册、文档里，AI 不了解你；上云端向量库又涉及隐私，复杂部署维护成本高。",
+  "principle": "工作流蓝图（无开源仓库，把长文交给编码 AI 按三里程碑复刻）：Python 3.12+uv，单文件 SQLite（WAL+sqlite-vec+FTS5）装 documents/chunks/全文/向量/微信原始消息五表，512 维向量；中文检索用纯 Python CJK Bigram+Unigram 进 FTS5，bge-small-zh 向量与 BM25 并行、RRF 融合，标题/小标题/正文权重 3/2/1。微信全量原始表与选择性向量化分离，群聊只索引本人发言上下文（作者称砍约 80% 噪声）；相册只读 Photos.sqlite 元数据与本地预览图不碰原图，mlx-vlm 描述+Vision OCR；音视频 mlx-whisper 离线转写。三层记忆：L1 常驻偏好/红线、L2 蒸馏档案（表达指纹/时间轴/人际图谱）、L3 标准 MCP 9 个工具；launchd 每日增量同步。数据规模与零上传均为作者自述，未独立核验；微信解密导出文中未展开，只说用 GitHub 成熟开源库。",
+  "how": [
+   "先拿一小批脱敏文档验证：入库→切片→混合检索→MCP 查询全链路",
+   "微信部分单独评估：导出工具来源、解密方式、账号风险，确认后再碰真实聊天记录",
+   "相册只读预览图验证不触发 iCloud 下载",
+   "与现有记忆体系对比：是否值得多维护一套本地库，试完回填结论"
+  ],
+  "pitfall": [
+   "隐私风险第一：11 年聊天+照片+人际图谱集中在一个库里，库文件泄露等于人生档案泄露——加密备份、访问控制、MCP 工具权限先定死，真实数据不进云端模型上下文前先想清",
+   "微信数据库解密导出是灰色地带，工具来源与账号风险自担，文中未给具体库名",
+   "作者数据规模/零上传/砍 80% 噪声全是自述；Mac+MLX 绑定苹果芯片，Windows 需换推理栈",
+   "复刻靠编码 AI 照蓝图写，工程量不小，维护（同步/去重/模型更新）是长期成本"
+  ],
+  "deployCmd": [
+   "# 无仓库：把原帖长文交给 Claude Code/Codex，按三里程碑复刻（核心库/检索/MCP → 照片音视频 → 微信与同步）"
+  ],
+  "coverColor": "indigo",
+  "iconKey": "brain",
+  "sourceUrl": "https://x.com/jasonamFzb24/status/2138974706695090425",
+  "coverTitle": "本地记忆中枢",
+  "coverSub": "纯离线蓝图 · 待试",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入册：它是什么",
+    "body": "**分类**：05 开源项目待试册 · 工作流蓝图  \n**状态**：待试（2027-01-02 入册，尚未实测）\n\nJason Zheng《一台 Mac 离线装下 11 年人生：纯本地个人 AI 记忆中枢完整实现蓝图》（X 长文，2027-01-01）。无开源仓库，照蓝图自实现。\n\n**X 原帖**：https://x.com/jasonamFzb24/status/2138974706695090425"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理：单文件库+混合检索+MCP",
+    "body": "- **存储**：SQLite+sqlite-vec+FTS5 单文件五表，512 维向量。\n- **检索**：CJK Bigram 全文 + bge-small-zh 向量，RRF 融合。\n- **微信**：全量原始表与选择性向量化分离，群聊只留本人上下文。\n- **相册/音视频**：只读预览图、mlx-vlm 描述、mlx-whisper 转写。\n- **记忆三层**：常驻偏好、蒸馏档案、MCP 9 工具按需检索。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试：试用清单",
+    "body": "- [ ] 脱敏小批数据跑通全链路\n- [ ] 微信导出工具与账号风险单独评估\n- [ ] 相册只读验证不触发下载\n- [ ] 与现有记忆体系对比后回填结论"
+   },
+   {
+    "id": "s4",
+    "title": "4. 避坑与定位",
+    "body": "- 人生档案集中一库，加密与权限先行\n- 微信解密导出灰色地带自担\n- 数字全是作者自述，Mac/MLX 绑定\n- 定位：**纯本地个人记忆**，与 #67 云端 Notebook 知识库正好两极\n\n**试用结论**：（待补）"
    }
   ]
  }
