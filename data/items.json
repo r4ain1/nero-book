@@ -4879,5 +4879,69 @@
     "body": "- 三家额度叠加，小任务别全套\n- 性格判断随版本过期\n- 脚本需自制，派活边界先定清\n- 定位：**多模型调度方法论**，与 #76/#77 的 Skill 思想互补\n\n**试用结论**：（待补）"
    }
   ]
+ },
+ {
+  "category": "05 开源项目待试册",
+  "catKey": "trylist",
+  "badge": "待试",
+  "isNew": true,
+  "date": "2027-01-02",
+  "tryStatus": "待试",
+  "starsDate": "2027-01-02",
+  "originAuthor": "Laowangba AI Lab（@pmlaowangba）",
+  "originUrl": "https://x.com/pmlaowangba/status/2138498689308209154",
+  "id": "05-edgetunnel",
+  "num": "85",
+  "title": "edgetunnel：Cloudflare Workers 免费边缘节点（待试，与现有代理同类）",
+  "stars": 51565,
+  "forks": 40180,
+  "license": "GPL-2.0",
+  "score": 0,
+  "who": "已有闲置域名+Cloudflare 账号、轻度日常使用的人；先入册收藏，动手前先看风险第一条",
+  "quote": "Cloudflare 免费套餐+自有域名搭 VLESS/Trojan/SS 节点出订阅——但免费额度上限和封号风险正是你现在已经撞上的。",
+  "pain": "付费机场持续花钱；想有个自己控制的轻量节点查文档、用 AI 工具，又不想买海外服务器。",
+  "principle": "开源项目 cmliu/edgetunnel（GPL-2.0，入册时 51,565 stars）：部署到 Cloudflare Workers 免费套餐，绑定自定义域名，生成自适应订阅导入 Clash Verge，VLESS/Trojan/SS 多协议面板。帖子流程是把避坑文章交给 AI Agent 配置（源码压缩包层级、配置后二次部署、灰云 DNS 验证、后台改 HOST 为自定义域名）。作者自述：约十分钟跑通、美区优选延迟 151–161ms、16 个优选节点；限制为免费套餐每天 10 万次请求（UTC 零点重置）、单次 10ms 计算时间。延迟与节点数为作者实测自述，未独立核验。",
+  "how": [
+   "先确认与现有 Cloudflare 代理项目的关系：同类方案，重复部署不解决额度问题",
+   "若试：闲置小号+闲置域名轻度测试，不与主力业务/账号混用",
+   "订阅链接不公开分享，UUID/路径定期轮换",
+   "试完回填结论：延迟、触顶频率、是否值得保留"
+  ],
+  "pitfall": [
+   "封号/额度风险第一：这正是你现有 Cloudflare Worker 代理已经连续命中的免费额度上限（CPU/每日请求）；公开模板+异常流量可能触发反滥用风控，升级 Paid 不让代理用途合规，只多一笔账单——不要为它付费",
+   "「0 元」前提是已有闲置域名和账号；域名本身要钱，帖子正文也提了买域名",
+   "多人共用/高频碎片请求最容易触顶，订阅泄露等于被蹭到封号",
+   "合规边界自担，在当地法律法规允许范围内使用"
+  ],
+  "deployCmd": [
+   "# 无终端命令：照原帖文章让 Agent 部署 cmliu/edgetunnel 到 Cloudflare Workers 并绑自定义域名"
+  ],
+  "coverColor": "cyan",
+  "iconKey": "globe",
+  "sourceUrl": "https://github.com/cmliu/edgetunnel",
+  "coverTitle": "edgetunnel",
+  "coverSub": "CF 免费节点 · 待试",
+  "sections": [
+   {
+    "id": "s1",
+    "title": "1. 为什么入册：它是什么",
+    "body": "**分类**：05 开源项目待试册 · 开源项目+部署工作流  \n**状态**：待试（2027-01-02 入册，尚未实测）\n\n[cmliu/edgetunnel](https://github.com/cmliu/edgetunnel)（GPL-2.0，入册时 51,565 stars）：Cloudflare Workers 上的 VLESS/Trojan/SS 多功能面板。\n\n**X 原帖**：https://x.com/pmlaowangba/status/2138498689308209154（内嵌文章 2137378028250702079）"
+   },
+   {
+    "id": "s2",
+    "title": "2. 原理：Workers+域名+订阅",
+    "body": "- **部署**：源码上 Workers 免费套餐，绑自定义域名（灰云 DNS 验证）。\n- **订阅**：自适应订阅导入 Clash Verge，多协议可选。\n- **限制**：每天 10 万请求、单次 10ms 计算，作者自述延迟约 151–161ms。"
+   },
+   {
+    "id": "s3",
+    "title": "3. 怎么试：试用清单",
+    "body": "- [ ] 先判断与现有代理是否重复\n- [ ] 闲置小号轻度测试\n- [ ] 订阅不外泄、定期轮换\n- [ ] 回填延迟与触顶情况"
+   },
+   {
+    "id": "s4",
+    "title": "4. 避坑与定位",
+    "body": "- 已撞额度上限，Paid 不解决合规\n- 0 元前提是已有域名账号\n- 共用最易触顶封号\n- 定位：**与现有 CF 代理同类**，价值在避坑流程而非新能力\n\n**试用结论**：（待补）"
+   }
+  ]
  }
 ]
